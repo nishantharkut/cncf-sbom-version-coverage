@@ -1,0 +1,58 @@
+endoflife.date: 490 products, 985 package URL identifiers, generated 2026-12-17
+CNCF CORPUS: 50110 package URL entries, 184 projects with package URLs
+  matched through a published identifier: 282 (0.6%), 21 products
+  status: {'eol': 212, 'no usable version': 30, 'supported': 27, 'no matching cycle': 13}
+  projects with at least one entry past end of life: 118 of 184; without gorilla: 11
+    gorilla                                  {'eol': 188}  projects flagged 115
+    react                                    {'no usable version': 9, 'supported': 11}  projects flagged 0
+    prometheus                               {'no matching cycle': 13}  projects flagged 0
+    eslint                                   {'no usable version': 3, 'eol': 9, 'supported': 1}  projects flagged 6
+    spring-boot                              {'no usable version': 8, 'eol': 1}  projects flagged 1
+    express                                  {'no usable version': 2, 'supported': 4}  projects flagged 0
+    spring-framework                         {'eol': 6}  projects flagged 1
+    nextjs                                   {'no usable version': 2, 'supported': 2}  projects flagged 0
+    font-awesome                             {'no usable version': 2, 'supported': 1}  projects flagged 0
+    kotlin                                   {'eol': 3}  projects flagged 2
+    ant                                      {'supported': 2}  projects flagged 0
+    angular                                  {'eol': 2}  projects flagged 2
+    tailwind-css                             {'supported': 1, 'eol': 1}  projects flagged 1
+    numpy                                    {'no usable version': 1, 'eol': 1}  projects flagged 1
+    bootstrap                                {'supported': 1, 'eol': 1}  projects flagged 1
+    jquery                                   {'supported': 2}  projects flagged 0
+    yarn                                     {'no usable version': 1}  projects flagged 0
+    vue                                      {'supported': 1}  projects flagged 0
+    apache-groovy                            {'supported': 1}  projects flagged 0
+    log4j                                    {'no usable version': 1}  projects flagged 0
+    eclipse-jetty                            {'no usable version': 1}  projects flagged 0
+  matching by product name instead would add 715 entries, 134 distinct packages, for example:
+     141  pkg:golang/github.com/json-iterator/go -> go
+      36  pkg:golang/github.com/cncf/xds/go -> go
+      35  pkg:golang/github.com/containerd/containerd -> containerd
+      34  pkg:npm/@types/node -> nodejs
+      32  pkg:golang/cloud.google.com/go -> go
+      30  pkg:golang/github.com/envoyproxy/go-control-plane/envoy -> envoy
+      27  pkg:golang/github.com/go-sql-driver/mysql -> mysql
+      24  pkg:golang/go.opentelemetry.io/otel/exporters/prometheus -> prometheus
+      21  pkg:golang/github.com/lann/ps -> powershell
+      18  pkg:golang/github.com/grpc-ecosystem/go-grpc-middleware/providers/prometheus -> prometheus
+      15  pkg:golang/k8s.io/kubernetes -> kubernetes
+      14  pkg:npm/@types/react -> react
+
+IMAGES: status of the distro and of runtimes found by identifier; distro packages judged by their upstream cycle are shown apart
+  alpine_3.15            distro alpine 3.15.11: eol since 2023-11-01 | no runtime found | distro packages by upstream cycle: {} []
+  alpine_3.23            distro alpine 3.23.8: supported | no runtime found | distro packages by upstream cycle: {} []
+  amazonlinux_2          distro amzn 2: eol since 2026-06-30 | no runtime found | distro packages by upstream cycle: {'eol': 1} ['python 2.7.18-1.amzn2.0.23']
+  amazonlinux_2023       distro amzn 2023: supported | no runtime found | distro packages by upstream cycle: {'eol': 1} ['python3 3.9.25-1.amzn2023.0.12']
+  centos_7               distro centos 7: eol since 2024-06-30 | no runtime found | distro packages by upstream cycle: {'eol': 1} ['python 2.7.5-89.el7']
+  debian_10-slim         distro debian 10.13: eol since 2024-06-30 | no runtime found | distro packages by upstream cycle: {'eol': 1} ['perl-base 5.28.1-6+deb10u1']
+  debian_12-slim         distro debian 12.15: supported | no runtime found | distro packages by upstream cycle: {'eol': 1} ['perl-base 5.36.0-7+deb12u4']
+  fedora_40              distro fedora 40: eol since 2025-05-13 | no runtime found | distro packages by upstream cycle: {} []
+  golang_1.20-alpine     distro alpine 3.19.1: eol since 2025-11-01 | go 1.20.14: eol | distro packages by upstream cycle: {} []
+  node_16-slim           distro debian 10.13: eol since 2024-06-30 | nodejs 16.20.2: eol; yarn 1.22.19: supported | distro packages by upstream cycle: {'eol': 1} ['perl-base 5.28.1-6+deb10u1']
+  node_24-slim           distro debian 12.15: supported | nodejs 24.24.0: supported; yarn 1.22.22: supported | distro packages by upstream cycle: {'eol': 1} ['perl-base 5.36.0-7+deb12u4']
+  python_3.13-slim       distro debian 13.8: supported | python 3.13.18: supported | distro packages by upstream cycle: {'supported': 1} []
+  python_3.8-slim        distro debian 12.7: supported | python 3.8.20: eol | distro packages by upstream cycle: {'eol': 1} ['perl-base 5.36.0-7+deb12u1']
+  rockylinux_9-minimal   distro rocky 9.9: supported | no runtime found | distro packages by upstream cycle: {} []
+  ubuntu_20.04           distro ubuntu 20.04: eol since 2025-05-31 | no runtime found | distro packages by upstream cycle: {} []
+  ubuntu_24.04           distro ubuntu 24.04: supported | no runtime found | distro packages by upstream cycle: {} []
+  on images whose distro is supported: {'supported images': 8, 'with a distro package past upstream end of life': 4, 'such packages': 4}

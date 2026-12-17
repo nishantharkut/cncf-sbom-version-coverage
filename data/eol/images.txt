@@ -1,0 +1,16 @@
+debian:10-slim
+debian:12-slim
+ubuntu:20.04
+ubuntu:24.04
+alpine:3.15
+alpine:3.23
+node:16-slim
+node:24-slim
+python:3.8-slim
+python:3.13-slim
+golang:1.20-alpine
+centos:7
+rockylinux:9-minimal
+amazonlinux:2
+amazonlinux:2023
+fedora:40

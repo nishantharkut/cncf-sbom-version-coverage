@@ -1,0 +1,712 @@
+{
+"source": "docker.io/library/node",
+"version": "24-slim",
+"timestamp": "2026-12-17T15:45:49+05:30",
+"components": [
+{
+"purl": "pkg:deb/debian/adduser@3.134?arch=all&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/apt@2.6.2?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/base-files@12.4%2Bdeb12u15?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/base-passwd@3.6.1?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/bash@5.2.15-2%2Bb13?arch=amd64&distro=debian-12.15&upstream=bash%405.2.15-2"
+},
+{
+"purl": "pkg:deb/debian/bsdutils@1%3A2.38.1-5%2Bdeb12u3?arch=amd64&distro=debian-12.15&upstream=util-linux%402.38.1-5%2Bdeb12u3"
+},
+{
+"purl": "pkg:deb/debian/coreutils@9.1-1?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/dash@0.5.12-2?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/debconf@1.5.82?arch=all&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/debian-archive-keyring@2023.3%2Bdeb12u2?arch=all&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/debianutils@5.7-0.5~deb12u1?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/diffutils@1%3A3.8-4?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/dpkg@1.21.23?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/e2fsprogs@1.47.0-2%2Bb2?arch=amd64&distro=debian-12.15&upstream=e2fsprogs%401.47.0-2"
+},
+{
+"purl": "pkg:deb/debian/findutils@4.9.0-4?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/gcc-12-base@12.2.0-14%2Bdeb12u1?arch=amd64&distro=debian-12.15&upstream=gcc-12"
+},
+{
+"purl": "pkg:deb/debian/gpgv@2.2.40-1.1%2Bdeb12u2?arch=amd64&distro=debian-12.15&upstream=gnupg2"
+},
+{
+"purl": "pkg:deb/debian/grep@3.8-5?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/gzip@1.12-1?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/hostname@3.23%2Bnmu1?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/init-system-helpers@1.65.2%2Bdeb12u1?arch=all&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/libacl1@2.3.1-3?arch=amd64&distro=debian-12.15&upstream=acl"
+},
+{
+"purl": "pkg:deb/debian/libapt-pkg6.0@2.6.2?arch=amd64&distro=debian-12.15&upstream=apt"
+},
+{
+"purl": "pkg:deb/debian/libattr1@1%3A2.5.1-4?arch=amd64&distro=debian-12.15&upstream=attr"
+},
+{
+"purl": "pkg:deb/debian/libaudit-common@1%3A3.0.9-1?arch=all&distro=debian-12.15&upstream=audit"
+},
+{
+"purl": "pkg:deb/debian/libaudit1@1%3A3.0.9-1?arch=amd64&distro=debian-12.15&upstream=audit"
+},
+{
+"purl": "pkg:deb/debian/libblkid1@2.38.1-5%2Bdeb12u3?arch=amd64&distro=debian-12.15&upstream=util-linux"
+},
+{
+"purl": "pkg:deb/debian/libbz2-1.0@1.0.8-5%2Bb1?arch=amd64&distro=debian-12.15&upstream=bzip2%401.0.8-5"
+},
+{
+"purl": "pkg:deb/debian/libc-bin@2.36-9%2Bdeb12u14?arch=amd64&distro=debian-12.15&upstream=glibc"
+},
+{
+"purl": "pkg:deb/debian/libc6@2.36-9%2Bdeb12u14?arch=amd64&distro=debian-12.15&upstream=glibc"
+},
+{
+"purl": "pkg:deb/debian/libcap-ng0@0.8.3-1%2Bb3?arch=amd64&distro=debian-12.15&upstream=libcap-ng%400.8.3-1"
+},
+{
+"purl": "pkg:deb/debian/libcap2@1%3A2.66-4%2Bdeb12u3%2Bb1?arch=amd64&distro=debian-12.15&upstream=libcap2%401%3A2.66-4%2Bdeb12u3"
+},
+{
+"purl": "pkg:deb/debian/libcom-err2@1.47.0-2%2Bb2?arch=amd64&distro=debian-12.15&upstream=e2fsprogs%401.47.0-2"
+},
+{
+"purl": "pkg:deb/debian/libcrypt1@1%3A4.4.33-2?arch=amd64&distro=debian-12.15&upstream=libxcrypt"
+},
+{
+"purl": "pkg:deb/debian/libdb5.3@5.3.28%2Bdfsg2-1?arch=amd64&distro=debian-12.15&upstream=db5.3"
+},
+{
+"purl": "pkg:deb/debian/libdebconfclient0@0.270?arch=amd64&distro=debian-12.15&upstream=cdebconf"
+},
+{
+"purl": "pkg:deb/debian/libext2fs2@1.47.0-2%2Bb2?arch=amd64&distro=debian-12.15&upstream=e2fsprogs%401.47.0-2"
+},
+{
+"purl": "pkg:deb/debian/libffi8@3.4.4-1?arch=amd64&distro=debian-12.15&upstream=libffi"
+},
+{
+"purl": "pkg:deb/debian/libgcc-s1@12.2.0-14%2Bdeb12u1?arch=amd64&distro=debian-12.15&upstream=gcc-12"
+},
+{
+"purl": "pkg:deb/debian/libgcrypt20@1.10.1-3%2Bdeb12u1?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/libgmp10@2%3A6.2.1%2Bdfsg1-1.1?arch=amd64&distro=debian-12.15&upstream=gmp"
+},
+{
+"purl": "pkg:deb/debian/libgnutls30@3.7.9-2%2Bdeb12u7?arch=amd64&distro=debian-12.15&upstream=gnutls28"
+},
+{
+"purl": "pkg:deb/debian/libgpg-error0@1.46-1?arch=amd64&distro=debian-12.15&upstream=libgpg-error"
+},
+{
+"purl": "pkg:deb/debian/libhogweed6@3.8.1-2?arch=amd64&distro=debian-12.15&upstream=nettle"
+},
+{
+"purl": "pkg:deb/debian/libidn2-0@2.3.3-1%2Bb1?arch=amd64&distro=debian-12.15&upstream=libidn2%402.3.3-1"
+},
+{
+"purl": "pkg:deb/debian/liblz4-1@1.9.4-1?arch=amd64&distro=debian-12.15&upstream=lz4"
+},
+{
+"purl": "pkg:deb/debian/liblzma5@5.4.1-1%2Bdeb12u2?arch=amd64&distro=debian-12.15&upstream=xz-utils"
+},
+{
+"purl": "pkg:deb/debian/libmd0@1.0.4-2?arch=amd64&distro=debian-12.15&upstream=libmd"
+},
+{
+"purl": "pkg:deb/debian/libmount1@2.38.1-5%2Bdeb12u3?arch=amd64&distro=debian-12.15&upstream=util-linux"
+},
+{
+"purl": "pkg:deb/debian/libnettle8@3.8.1-2?arch=amd64&distro=debian-12.15&upstream=nettle"
+},
+{
+"purl": "pkg:deb/debian/libp11-kit0@0.24.1-2?arch=amd64&distro=debian-12.15&upstream=p11-kit"
+},
+{
+"purl": "pkg:deb/debian/libpam-modules-bin@1.5.2-6%2Bdeb12u2?arch=amd64&distro=debian-12.15&upstream=pam"
+},
+{
+"purl": "pkg:deb/debian/libpam-modules@1.5.2-6%2Bdeb12u2?arch=amd64&distro=debian-12.15&upstream=pam"
+},
+{
+"purl": "pkg:deb/debian/libpam-runtime@1.5.2-6%2Bdeb12u2?arch=all&distro=debian-12.15&upstream=pam"
+},
+{
+"purl": "pkg:deb/debian/libpam0g@1.5.2-6%2Bdeb12u2?arch=amd64&distro=debian-12.15&upstream=pam"
+},
+{
+"purl": "pkg:deb/debian/libpcre2-8-0@10.42-1%2Bdeb12u2?arch=amd64&distro=debian-12.15&upstream=pcre2"
+},
+{
+"purl": "pkg:deb/debian/libseccomp2@2.5.4-1%2Bdeb12u1?arch=amd64&distro=debian-12.15&upstream=libseccomp"
+},
+{
+"purl": "pkg:deb/debian/libselinux1@3.4-1%2Bb6?arch=amd64&distro=debian-12.15&upstream=libselinux%403.4-1"
+},
+{
+"purl": "pkg:deb/debian/libsemanage-common@3.4-1?arch=all&distro=debian-12.15&upstream=libsemanage"
+},
+{
+"purl": "pkg:deb/debian/libsemanage2@3.4-1%2Bb5?arch=amd64&distro=debian-12.15&upstream=libsemanage%403.4-1"
+},
+{
+"purl": "pkg:deb/debian/libsepol2@3.4-2.1?arch=amd64&distro=debian-12.15&upstream=libsepol"
+},
+{
+"purl": "pkg:deb/debian/libsmartcols1@2.38.1-5%2Bdeb12u3?arch=amd64&distro=debian-12.15&upstream=util-linux"
+},
+{
+"purl": "pkg:deb/debian/libss2@1.47.0-2%2Bb2?arch=amd64&distro=debian-12.15&upstream=e2fsprogs%401.47.0-2"
+},
+{
+"purl": "pkg:deb/debian/libstdc%2B%2B6@12.2.0-14%2Bdeb12u1?arch=amd64&distro=debian-12.15&upstream=gcc-12"
+},
+{
+"purl": "pkg:deb/debian/libsystemd0@252.39-1~deb12u2?arch=amd64&distro=debian-12.15&upstream=systemd"
+},
+{
+"purl": "pkg:deb/debian/libtasn1-6@4.19.0-2%2Bdeb12u1?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/libtinfo6@6.4-4?arch=amd64&distro=debian-12.15&upstream=ncurses"
+},
+{
+"purl": "pkg:deb/debian/libudev1@252.39-1~deb12u2?arch=amd64&distro=debian-12.15&upstream=systemd"
+},
+{
+"purl": "pkg:deb/debian/libunistring2@1.0-2?arch=amd64&distro=debian-12.15&upstream=libunistring"
+},
+{
+"purl": "pkg:deb/debian/libuuid1@2.38.1-5%2Bdeb12u3?arch=amd64&distro=debian-12.15&upstream=util-linux"
+},
+{
+"purl": "pkg:deb/debian/libxxhash0@0.8.1-1?arch=amd64&distro=debian-12.15&upstream=xxhash"
+},
+{
+"purl": "pkg:deb/debian/libzstd1@1.5.4%2Bdfsg2-5?arch=amd64&distro=debian-12.15&upstream=libzstd"
+},
+{
+"purl": "pkg:deb/debian/login@1%3A4.13%2Bdfsg1-1%2Bdeb12u2?arch=amd64&distro=debian-12.15&upstream=shadow"
+},
+{
+"purl": "pkg:deb/debian/logsave@1.47.0-2%2Bb2?arch=amd64&distro=debian-12.15&upstream=e2fsprogs%401.47.0-2"
+},
+{
+"purl": "pkg:deb/debian/mawk@1.3.4.20200120-3.1?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/mount@2.38.1-5%2Bdeb12u3?arch=amd64&distro=debian-12.15&upstream=util-linux"
+},
+{
+"purl": "pkg:deb/debian/ncurses-base@6.4-4?arch=all&distro=debian-12.15&upstream=ncurses"
+},
+{
+"purl": "pkg:deb/debian/ncurses-bin@6.4-4?arch=amd64&distro=debian-12.15&upstream=ncurses"
+},
+{
+"purl": "pkg:deb/debian/passwd@1%3A4.13%2Bdfsg1-1%2Bdeb12u2?arch=amd64&distro=debian-12.15&upstream=shadow"
+},
+{
+"purl": "pkg:deb/debian/perl-base@5.36.0-7%2Bdeb12u4?arch=amd64&distro=debian-12.15&upstream=perl"
+},
+{
+"purl": "pkg:deb/debian/sed@4.9-1%2Bdeb12u1?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/sysvinit-utils@3.06-4?arch=amd64&distro=debian-12.15&upstream=sysvinit"
+},
+{
+"purl": "pkg:deb/debian/tar@1.34%2Bdfsg-1.2%2Bdeb12u1?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/tzdata@2026f-0%2Bdeb12u1?arch=all&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/usr-is-merged@37~deb12u1?arch=all&distro=debian-12.15&upstream=usrmerge"
+},
+{
+"purl": "pkg:deb/debian/util-linux-extra@2.38.1-5%2Bdeb12u3?arch=amd64&distro=debian-12.15&upstream=util-linux"
+},
+{
+"purl": "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?arch=amd64&distro=debian-12.15"
+},
+{
+"purl": "pkg:deb/debian/zlib1g@1%3A1.2.13.dfsg-1?arch=amd64&distro=debian-12.15&upstream=zlib"
+},
+{
+"purl": "pkg:generic/node@24.24.0"
+},
+{
+"purl": "pkg:npm/%40gar/promise-retry@1.0.3"
+},
+{
+"purl": "pkg:npm/%40isaacs/fs-minipass@4.0.1"
+},
+{
+"purl": "pkg:npm/%40isaacs/string-locale-compare@1.1.0"
+},
+{
+"purl": "pkg:npm/%40npmcli/agent@4.0.2"
+},
+{
+"purl": "pkg:npm/%40npmcli/arborist@9.9.4"
+},
+{
+"purl": "pkg:npm/%40npmcli/config@10.14.1"
+},
+{
+"purl": "pkg:npm/%40npmcli/fs@5.0.0"
+},
+{
+"purl": "pkg:npm/%40npmcli/git@7.0.2"
+},
+{
+"purl": "pkg:npm/%40npmcli/installed-package-contents@4.0.0"
+},
+{
+"purl": "pkg:npm/%40npmcli/map-workspaces@5.0.3"
+},
+{
+"purl": "pkg:npm/%40npmcli/metavuln-calculator@9.0.3"
+},
+{
+"purl": "pkg:npm/%40npmcli/name-from-folder@4.0.0"
+},
+{
+"purl": "pkg:npm/%40npmcli/node-gyp@5.0.0"
+},
+{
+"purl": "pkg:npm/%40npmcli/package-json@7.0.5"
+},
+{
+"purl": "pkg:npm/%40npmcli/promise-spawn@9.0.2"
+},
+{
+"purl": "pkg:npm/%40npmcli/query@5.0.0"
+},
+{
+"purl": "pkg:npm/%40npmcli/redact@4.0.0"
+},
+{
+"purl": "pkg:npm/%40npmcli/run-script@10.0.4"
+},
+{
+"purl": "pkg:npm/%40sigstore/bundle@4.0.0"
+},
+{
+"purl": "pkg:npm/%40sigstore/core@3.2.1"
+},
+{
+"purl": "pkg:npm/%40sigstore/protobuf-specs@0.5.1"
+},
+{
+"purl": "pkg:npm/%40sigstore/sign@4.1.1"
+},
+{
+"purl": "pkg:npm/%40sigstore/tuf@4.0.2"
+},
+{
+"purl": "pkg:npm/%40sigstore/verify@3.1.1"
+},
+{
+"purl": "pkg:npm/%40tufjs/canonical-json@2.0.0"
+},
+{
+"purl": "pkg:npm/%40tufjs/models@4.1.0"
+},
+{
+"purl": "pkg:npm/abbrev@4.0.0"
+},
+{
+"purl": "pkg:npm/agent-base@7.1.4"
+},
+{
+"purl": "pkg:npm/aproba@2.1.0"
+},
+{
+"purl": "pkg:npm/archy@1.0.0"
+},
+{
+"purl": "pkg:npm/balanced-match@4.0.4"
+},
+{
+"purl": "pkg:npm/bin-links@6.0.3"
+},
+{
+"purl": "pkg:npm/binary-extensions@3.1.0"
+},
+{
+"purl": "pkg:npm/brace-expansion@5.0.12"
+},
+{
+"purl": "pkg:npm/cacache@20.0.4"
+},
+{
+"purl": "pkg:npm/chalk@5.6.2"
+},
+{
+"purl": "pkg:npm/chownr@3.0.0"
+},
+{
+"purl": "pkg:npm/ci-info@4.4.0"
+},
+{
+"purl": "pkg:npm/cidr-regex@5.0.5"
+},
+{
+"purl": "pkg:npm/cmd-shim@8.0.0"
+},
+{
+"purl": "pkg:npm/common-ancestor-path@2.0.0"
+},
+{
+"purl": "pkg:npm/corepack@0.37.0"
+},
+{
+"purl": "pkg:npm/cssesc@3.0.0"
+},
+{
+"purl": "pkg:npm/debug@4.4.3"
+},
+{
+"purl": "pkg:npm/diff@8.0.4"
+},
+{
+"purl": "pkg:npm/env-paths@2.2.1"
+},
+{
+"purl": "pkg:npm/exponential-backoff@3.1.3"
+},
+{
+"purl": "pkg:npm/fastest-levenshtein@1.0.16"
+},
+{
+"purl": "pkg:npm/fdir@6.5.0"
+},
+{
+"purl": "pkg:npm/fs-minipass@3.0.3"
+},
+{
+"purl": "pkg:npm/glob@13.0.6"
+},
+{
+"purl": "pkg:npm/graceful-fs@4.2.11"
+},
+{
+"purl": "pkg:npm/hosted-git-info@9.0.3"
+},
+{
+"purl": "pkg:npm/http-cache-semantics@4.3.0"
+},
+{
+"purl": "pkg:npm/http-proxy-agent@7.0.2"
+},
+{
+"purl": "pkg:npm/https-proxy-agent@7.0.6"
+},
+{
+"purl": "pkg:npm/iconv-lite@0.7.2"
+},
+{
+"purl": "pkg:npm/ignore-walk@8.0.0"
+},
+{
+"purl": "pkg:npm/ini@6.0.0"
+},
+{
+"purl": "pkg:npm/init-package-json@8.2.5"
+},
+{
+"purl": "pkg:npm/ip-address@10.7.5"
+},
+{
+"purl": "pkg:npm/is-cidr@6.0.4"
+},
+{
+"purl": "pkg:npm/isexe@4.0.0"
+},
+{
+"purl": "pkg:npm/json-parse-even-better-errors@5.0.0"
+},
+{
+"purl": "pkg:npm/json-stringify-nice@1.1.4"
+},
+{
+"purl": "pkg:npm/jsonparse@1.3.1"
+},
+{
+"purl": "pkg:npm/just-diff-apply@5.5.0"
+},
+{
+"purl": "pkg:npm/just-diff@6.0.2"
+},
+{
+"purl": "pkg:npm/libnpmaccess@10.0.3"
+},
+{
+"purl": "pkg:npm/libnpmdiff@8.1.15"
+},
+{
+"purl": "pkg:npm/libnpmexec@10.3.6"
+},
+{
+"purl": "pkg:npm/libnpmfund@7.0.29"
+},
+{
+"purl": "pkg:npm/libnpmorg@8.0.1"
+},
+{
+"purl": "pkg:npm/libnpmpack@9.1.16"
+},
+{
+"purl": "pkg:npm/libnpmpublish@11.2.1"
+},
+{
+"purl": "pkg:npm/libnpmsearch@9.0.1"
+},
+{
+"purl": "pkg:npm/libnpmteam@8.0.2"
+},
+{
+"purl": "pkg:npm/libnpmversion@8.0.4"
+},
+{
+"purl": "pkg:npm/lru-cache@11.5.1"
+},
+{
+"purl": "pkg:npm/make-fetch-happen@15.0.6"
+},
+{
+"purl": "pkg:npm/minimatch@10.2.5"
+},
+{
+"purl": "pkg:npm/minipass-collect@2.0.1"
+},
+{
+"purl": "pkg:npm/minipass-fetch@5.0.2"
+},
+{
+"purl": "pkg:npm/minipass-flush@1.0.6"
+},
+{
+"purl": "pkg:npm/minipass-pipeline@1.2.4"
+},
+{
+"purl": "pkg:npm/minipass-sized@2.0.0"
+},
+{
+"purl": "pkg:npm/minipass@3.3.6"
+},
+{
+"purl": "pkg:npm/minipass@7.1.3"
+},
+{
+"purl": "pkg:npm/minizlib@3.1.0"
+},
+{
+"purl": "pkg:npm/ms@2.1.3"
+},
+{
+"purl": "pkg:npm/mute-stream@3.0.0"
+},
+{
+"purl": "pkg:npm/negotiator@1.0.0"
+},
+{
+"purl": "pkg:npm/node-gyp@12.4.0"
+},
+{
+"purl": "pkg:npm/nopt@9.0.0"
+},
+{
+"purl": "pkg:npm/npm-audit-report@7.0.0"
+},
+{
+"purl": "pkg:npm/npm-bundled@5.0.0"
+},
+{
+"purl": "pkg:npm/npm-install-checks@8.0.0"
+},
+{
+"purl": "pkg:npm/npm-normalize-package-bin@5.0.0"
+},
+{
+"purl": "pkg:npm/npm-package-arg@13.0.2"
+},
+{
+"purl": "pkg:npm/npm-packlist@10.0.4"
+},
+{
+"purl": "pkg:npm/npm-pick-manifest@11.0.3"
+},
+{
+"purl": "pkg:npm/npm-profile@12.0.2"
+},
+{
+"purl": "pkg:npm/npm-registry-fetch@19.1.1"
+},
+{
+"purl": "pkg:npm/npm-user-validate@4.0.0"
+},
+{
+"purl": "pkg:npm/npm@11.21.3"
+},
+{
+"purl": "pkg:npm/p-map@7.0.4"
+},
+{
+"purl": "pkg:npm/pacote@21.5.2"
+},
+{
+"purl": "pkg:npm/parse-conflict-json@5.0.1"
+},
+{
+"purl": "pkg:npm/path-scurry@2.0.2"
+},
+{
+"purl": "pkg:npm/picomatch@4.0.4"
+},
+{
+"purl": "pkg:npm/postcss-selector-parser@7.1.6"
+},
+{
+"purl": "pkg:npm/proc-log@6.1.0"
+},
+{
+"purl": "pkg:npm/proggy@4.0.0"
+},
+{
+"purl": "pkg:npm/promise-all-reject-late@1.0.1"
+},
+{
+"purl": "pkg:npm/promise-call-limit@3.0.2"
+},
+{
+"purl": "pkg:npm/promzard@3.0.1"
+},
+{
+"purl": "pkg:npm/qrcode-terminal@0.12.0"
+},
+{
+"purl": "pkg:npm/read-cmd-shim@6.0.0"
+},
+{
+"purl": "pkg:npm/read@5.0.1"
+},
+{
+"purl": "pkg:npm/safer-buffer@2.1.2"
+},
+{
+"purl": "pkg:npm/semver@7.8.6"
+},
+{
+"purl": "pkg:npm/signal-exit@4.1.0"
+},
+{
+"purl": "pkg:npm/sigstore@4.1.1"
+},
+{
+"purl": "pkg:npm/smart-buffer@4.2.0"
+},
+{
+"purl": "pkg:npm/socks-proxy-agent@8.0.5"
+},
+{
+"purl": "pkg:npm/socks@2.8.9"
+},
+{
+"purl": "pkg:npm/spdx-exceptions@2.5.0"
+},
+{
+"purl": "pkg:npm/spdx-expression-parse@4.0.0"
+},
+{
+"purl": "pkg:npm/spdx-license-ids@3.0.23"
+},
+{
+"purl": "pkg:npm/ssri@13.0.1"
+},
+{
+"purl": "pkg:npm/supports-color@10.2.2"
+},
+{
+"purl": "pkg:npm/tar@7.5.22"
+},
+{
+"purl": "pkg:npm/text-table@0.2.0"
+},
+{
+"purl": "pkg:npm/tiny-relative-date@2.0.2"
+},
+{
+"purl": "pkg:npm/tinyglobby@0.2.17"
+},
+{
+"purl": "pkg:npm/treeverse@3.0.0"
+},
+{
+"purl": "pkg:npm/tuf-js@4.1.0"
+},
+{
+"purl": "pkg:npm/undici@6.29.1"
+},
+{
+"purl": "pkg:npm/util-deprecate@1.0.2"
+},
+{
+"purl": "pkg:npm/validate-npm-package-name@7.0.2"
+},
+{
+"purl": "pkg:npm/walk-up-path@4.0.0"
+},
+{
+"purl": "pkg:npm/which@6.0.1"
+},
+{
+"purl": "pkg:npm/write-file-atomic@7.0.1"
+},
+{
+"purl": "pkg:npm/yallist@4.0.0"
+},
+{
+"purl": "pkg:npm/yallist@5.0.0"
+},
+{
+"purl": "pkg:npm/yarn@1.22.22"
+}
+]
+}

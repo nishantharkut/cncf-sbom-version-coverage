@@ -1,0 +1,34 @@
+CORPUS
+  SBOMs: 220 (newest release per CNCF project in cncf-project-sboms)
+  generators: {'bom': 147, 'mikebom': 73}
+  SBOMs with no package URL: 36
+  purl entries: 50,110, by type: {'golang': 33008, 'npm': 11775, 'cargo': 3935, 'maven': 709, 'pypi': 633, 'generic': 50}
+  entries without a version: 1,031 of 50,110 (2.1%)
+
+GO MAJOR-VERSION BLIND SPOT
+  distinct Go modules: 3,742
+  with a newer major under a /vN (or gopkg.in .vN) path: 356 of 3,742 (9.5%)
+  Go entries on such a module: 2,204 of 33,008 (6.7%)
+  SBOMs with at least one: 163 of 170 (95.9%)
+  Go entries with a clean installed version: 28,664 (unknown, pseudo or unparsable: 4,344)
+  of those, a major behind on the same path only: 794 of 28,664 (2.8%)
+  of those, a major behind on the same path or through a newer /vN path: 2,785 of 28,664 (9.7%)
+  newest major found minus path major (5 = the probe limit of five): {1: 218, 2: 61, 3: 24, 4: 16, 5: 37}
+  most common: go.yaml.in/yaml/v3 (latest on own path v3.0.6, newer major v4, 106 SBOMs), go.yaml.in/yaml/v2 (latest on own path v2.4.5, newer major v4, 103 SBOMs), gopkg.in/evanphx/json-patch.v4 (latest on own path v4.13.0, newer major v5, 100 SBOMs), gopkg.in/yaml.v2 (latest on own path v2.4.0, newer major v3, 98 SBOMs), sigs.k8s.io/structured-merge-diff/v6 (latest on own path v6.4.2, newer major v7, 83 SBOMs), gomodules.xyz/jsonpatch/v2 (latest on own path v2.5.0, newer major v3, 82 SBOMs), github.com/evanphx/json-patch (latest on own path v0.5.2, newer major v5, 70 SBOMs), github.com/cenkalti/backoff/v4 (latest on own path v4.3.0, newer major v7, 66 SBOMs)
+
+GO PSEUDO-VERSIONS
+  Go entries on a pseudo-version: 4,343 of 33,008 (13.2%)
+  of those, on modules whose @latest on the proxy is itself a pseudo-version (no tagged release on that path): 3,260 of 4,343 (75.1%)
+  where the module has a tagged release (1,060 entries): the pseudo-version commit is newer than the latest tag in 604 of 1,060 (57.0%), and over a year older in 317 of 1,060 (29.9%)
+
+DEPS.DEV VERSIONBATCH (request budget for a refresh)
+  entries with a version in deps.dev ecosystems: 49,042, distinct versions: 18,033
+  golang: 8,777 versions, found 8,474 of 8,777 (96.5%), already default 1,556 of 8,474 (18.4%), packages needing GetPackage 2,469 of 3,578
+  npm: 6,083 versions, found 6,041 of 6,083 (99.3%), already default 1,292 of 6,041 (21.4%), packages needing GetPackage 2,427 of 3,374
+  cargo: 2,069 versions, found 2,008 of 2,069 (97.1%), already default 416 of 2,008 (20.7%), packages needing GetPackage 905 of 1,246
+  maven: 641 versions, found 491 of 641 (76.6%), already default 45 of 491 (9.2%), packages needing GetPackage 325 of 367
+  pypi: 463 versions, found 445 of 463 (96.1%), already default 93 of 445 (20.9%), packages needing GetPackage 277 of 364
+  versionbatch pages for 18,033 versions: 181 POSTs, each re-sending up to 5,000 keys (about 478 KB for a full batch)
+  at BOMHort's deps.dev limit of 2 requests a second: about 1.5 minutes for the batch pages
+  then GetPackage only for packages whose version is not the default: 6,403 more requests (about 53 minutes at 2/s), against 8,929 if every package is fetched
+  not found: 574 of 18,033 (3.2%)

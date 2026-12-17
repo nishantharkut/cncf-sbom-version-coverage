@@ -1,0 +1,283 @@
+{
+"source": "docker.io/library/ubuntu",
+"version": "20.04",
+"timestamp": "2026-12-17T15:45:33+05:30",
+"components": [
+{
+"purl": "pkg:deb/ubuntu/adduser@3.118ubuntu2?arch=all&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/apt@2.0.10?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/base-files@11ubuntu5.8?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/base-passwd@3.5.47?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/bash@5.0-6ubuntu1.2?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/bsdutils@1%3A2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04&upstream=util-linux%402.34-0.1ubuntu9.6"
+},
+{
+"purl": "pkg:deb/ubuntu/bzip2@1.0.8-2?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/coreutils@8.30-3ubuntu2?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/dash@0.5.10.2-6?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/debconf@1.5.73?arch=all&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/debianutils@4.9.1?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/diffutils@1%3A3.7-3?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/dpkg@1.19.7ubuntu3.2?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/e2fsprogs@1.45.5-2ubuntu1.2?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/fdisk@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04&upstream=util-linux"
+},
+{
+"purl": "pkg:deb/ubuntu/findutils@4.7.0-1ubuntu1?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/gcc-10-base@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04&upstream=gcc-10"
+},
+{
+"purl": "pkg:deb/ubuntu/gpgv@2.2.19-3ubuntu2.4?arch=amd64&distro=ubuntu-20.04&upstream=gnupg2"
+},
+{
+"purl": "pkg:deb/ubuntu/grep@3.4-1?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/gzip@1.10-0ubuntu4.1?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/hostname@3.23?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/init-system-helpers@1.57?arch=all&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/libacl1@2.2.53-6?arch=amd64&distro=ubuntu-20.04&upstream=acl"
+},
+{
+"purl": "pkg:deb/ubuntu/libapt-pkg6.0@2.0.10?arch=amd64&distro=ubuntu-20.04&upstream=apt"
+},
+{
+"purl": "pkg:deb/ubuntu/libattr1@1%3A2.4.48-5?arch=amd64&distro=ubuntu-20.04&upstream=attr"
+},
+{
+"purl": "pkg:deb/ubuntu/libaudit-common@1%3A2.8.5-2ubuntu6?arch=all&distro=ubuntu-20.04&upstream=audit"
+},
+{
+"purl": "pkg:deb/ubuntu/libaudit1@1%3A2.8.5-2ubuntu6?arch=amd64&distro=ubuntu-20.04&upstream=audit"
+},
+{
+"purl": "pkg:deb/ubuntu/libblkid1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04&upstream=util-linux"
+},
+{
+"purl": "pkg:deb/ubuntu/libbz2-1.0@1.0.8-2?arch=amd64&distro=ubuntu-20.04&upstream=bzip2"
+},
+{
+"purl": "pkg:deb/ubuntu/libc-bin@2.31-0ubuntu9.17?arch=amd64&distro=ubuntu-20.04&upstream=glibc"
+},
+{
+"purl": "pkg:deb/ubuntu/libc6@2.31-0ubuntu9.17?arch=amd64&distro=ubuntu-20.04&upstream=glibc"
+},
+{
+"purl": "pkg:deb/ubuntu/libcap-ng0@0.7.9-2.1build1?arch=amd64&distro=ubuntu-20.04&upstream=libcap-ng"
+},
+{
+"purl": "pkg:deb/ubuntu/libcom-err2@1.45.5-2ubuntu1.2?arch=amd64&distro=ubuntu-20.04&upstream=e2fsprogs"
+},
+{
+"purl": "pkg:deb/ubuntu/libcrypt1@1%3A4.4.10-10ubuntu4?arch=amd64&distro=ubuntu-20.04&upstream=libxcrypt"
+},
+{
+"purl": "pkg:deb/ubuntu/libdb5.3@5.3.28%2Bdfsg1-0.6ubuntu2?arch=amd64&distro=ubuntu-20.04&upstream=db5.3"
+},
+{
+"purl": "pkg:deb/ubuntu/libdebconfclient0@0.251ubuntu1?arch=amd64&distro=ubuntu-20.04&upstream=cdebconf"
+},
+{
+"purl": "pkg:deb/ubuntu/libext2fs2@1.45.5-2ubuntu1.2?arch=amd64&distro=ubuntu-20.04&upstream=e2fsprogs"
+},
+{
+"purl": "pkg:deb/ubuntu/libfdisk1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04&upstream=util-linux"
+},
+{
+"purl": "pkg:deb/ubuntu/libffi7@3.3-4?arch=amd64&distro=ubuntu-20.04&upstream=libffi"
+},
+{
+"purl": "pkg:deb/ubuntu/libgcc-s1@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04&upstream=gcc-10"
+},
+{
+"purl": "pkg:deb/ubuntu/libgcrypt20@1.8.5-5ubuntu1.1?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/libgmp10@2%3A6.2.0%2Bdfsg-4ubuntu0.1?arch=amd64&distro=ubuntu-20.04&upstream=gmp"
+},
+{
+"purl": "pkg:deb/ubuntu/libgnutls30@3.6.13-2ubuntu1.12?arch=amd64&distro=ubuntu-20.04&upstream=gnutls28"
+},
+{
+"purl": "pkg:deb/ubuntu/libgpg-error0@1.37-1?arch=amd64&distro=ubuntu-20.04&upstream=libgpg-error"
+},
+{
+"purl": "pkg:deb/ubuntu/libhogweed5@3.5.1%2Breally3.5.1-2ubuntu0.2?arch=amd64&distro=ubuntu-20.04&upstream=nettle"
+},
+{
+"purl": "pkg:deb/ubuntu/libidn2-0@2.2.0-2?arch=amd64&distro=ubuntu-20.04&upstream=libidn2"
+},
+{
+"purl": "pkg:deb/ubuntu/liblz4-1@1.9.2-2ubuntu0.20.04.1?arch=amd64&distro=ubuntu-20.04&upstream=lz4"
+},
+{
+"purl": "pkg:deb/ubuntu/liblzma5@5.2.4-1ubuntu1.1?arch=amd64&distro=ubuntu-20.04&upstream=xz-utils"
+},
+{
+"purl": "pkg:deb/ubuntu/libmount1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04&upstream=util-linux"
+},
+{
+"purl": "pkg:deb/ubuntu/libncurses6@6.2-0ubuntu2.1?arch=amd64&distro=ubuntu-20.04&upstream=ncurses"
+},
+{
+"purl": "pkg:deb/ubuntu/libncursesw6@6.2-0ubuntu2.1?arch=amd64&distro=ubuntu-20.04&upstream=ncurses"
+},
+{
+"purl": "pkg:deb/ubuntu/libnettle7@3.5.1%2Breally3.5.1-2ubuntu0.2?arch=amd64&distro=ubuntu-20.04&upstream=nettle"
+},
+{
+"purl": "pkg:deb/ubuntu/libp11-kit0@0.23.20-1ubuntu0.1?arch=amd64&distro=ubuntu-20.04&upstream=p11-kit"
+},
+{
+"purl": "pkg:deb/ubuntu/libpam-modules-bin@1.3.1-5ubuntu4.7?arch=amd64&distro=ubuntu-20.04&upstream=pam"
+},
+{
+"purl": "pkg:deb/ubuntu/libpam-modules@1.3.1-5ubuntu4.7?arch=amd64&distro=ubuntu-20.04&upstream=pam"
+},
+{
+"purl": "pkg:deb/ubuntu/libpam-runtime@1.3.1-5ubuntu4.7?arch=all&distro=ubuntu-20.04&upstream=pam"
+},
+{
+"purl": "pkg:deb/ubuntu/libpam0g@1.3.1-5ubuntu4.7?arch=amd64&distro=ubuntu-20.04&upstream=pam"
+},
+{
+"purl": "pkg:deb/ubuntu/libpcre2-8-0@10.34-7ubuntu0.1?arch=amd64&distro=ubuntu-20.04&upstream=pcre2"
+},
+{
+"purl": "pkg:deb/ubuntu/libpcre3@2%3A8.39-12ubuntu0.1?arch=amd64&distro=ubuntu-20.04&upstream=pcre3"
+},
+{
+"purl": "pkg:deb/ubuntu/libprocps8@2%3A3.3.16-1ubuntu2.4?arch=amd64&distro=ubuntu-20.04&upstream=procps"
+},
+{
+"purl": "pkg:deb/ubuntu/libseccomp2@2.5.1-1ubuntu1~20.04.2?arch=amd64&distro=ubuntu-20.04&upstream=libseccomp"
+},
+{
+"purl": "pkg:deb/ubuntu/libselinux1@3.0-1build2?arch=amd64&distro=ubuntu-20.04&upstream=libselinux"
+},
+{
+"purl": "pkg:deb/ubuntu/libsemanage-common@3.0-1build2?arch=all&distro=ubuntu-20.04&upstream=libsemanage"
+},
+{
+"purl": "pkg:deb/ubuntu/libsemanage1@3.0-1build2?arch=amd64&distro=ubuntu-20.04&upstream=libsemanage"
+},
+{
+"purl": "pkg:deb/ubuntu/libsepol1@3.0-1ubuntu0.1?arch=amd64&distro=ubuntu-20.04&upstream=libsepol"
+},
+{
+"purl": "pkg:deb/ubuntu/libsmartcols1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04&upstream=util-linux"
+},
+{
+"purl": "pkg:deb/ubuntu/libss2@1.45.5-2ubuntu1.2?arch=amd64&distro=ubuntu-20.04&upstream=e2fsprogs"
+},
+{
+"purl": "pkg:deb/ubuntu/libstdc%2B%2B6@10.5.0-1ubuntu1~20.04?arch=amd64&distro=ubuntu-20.04&upstream=gcc-10"
+},
+{
+"purl": "pkg:deb/ubuntu/libsystemd0@245.4-4ubuntu3.24?arch=amd64&distro=ubuntu-20.04&upstream=systemd"
+},
+{
+"purl": "pkg:deb/ubuntu/libtasn1-6@4.16.0-2ubuntu0.1?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/libtinfo6@6.2-0ubuntu2.1?arch=amd64&distro=ubuntu-20.04&upstream=ncurses"
+},
+{
+"purl": "pkg:deb/ubuntu/libudev1@245.4-4ubuntu3.24?arch=amd64&distro=ubuntu-20.04&upstream=systemd"
+},
+{
+"purl": "pkg:deb/ubuntu/libunistring2@0.9.10-2?arch=amd64&distro=ubuntu-20.04&upstream=libunistring"
+},
+{
+"purl": "pkg:deb/ubuntu/libuuid1@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04&upstream=util-linux"
+},
+{
+"purl": "pkg:deb/ubuntu/libzstd1@1.4.4%2Bdfsg-3ubuntu0.1?arch=amd64&distro=ubuntu-20.04&upstream=libzstd"
+},
+{
+"purl": "pkg:deb/ubuntu/login@1%3A4.8.1-1ubuntu5.20.04.5?arch=amd64&distro=ubuntu-20.04&upstream=shadow"
+},
+{
+"purl": "pkg:deb/ubuntu/logsave@1.45.5-2ubuntu1.2?arch=amd64&distro=ubuntu-20.04&upstream=e2fsprogs"
+},
+{
+"purl": "pkg:deb/ubuntu/lsb-base@11.1.0ubuntu2?arch=all&distro=ubuntu-20.04&upstream=lsb"
+},
+{
+"purl": "pkg:deb/ubuntu/mawk@1.3.4.20200120-2?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/mount@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04&upstream=util-linux"
+},
+{
+"purl": "pkg:deb/ubuntu/ncurses-base@6.2-0ubuntu2.1?arch=all&distro=ubuntu-20.04&upstream=ncurses"
+},
+{
+"purl": "pkg:deb/ubuntu/ncurses-bin@6.2-0ubuntu2.1?arch=amd64&distro=ubuntu-20.04&upstream=ncurses"
+},
+{
+"purl": "pkg:deb/ubuntu/passwd@1%3A4.8.1-1ubuntu5.20.04.5?arch=amd64&distro=ubuntu-20.04&upstream=shadow"
+},
+{
+"purl": "pkg:deb/ubuntu/perl-base@5.30.0-9ubuntu0.5?arch=amd64&distro=ubuntu-20.04&upstream=perl"
+},
+{
+"purl": "pkg:deb/ubuntu/procps@2%3A3.3.16-1ubuntu2.4?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/sed@4.7-1?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/sensible-utils@0.0.12%2Bnmu1?arch=all&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/sysvinit-utils@2.96-2.1ubuntu1?arch=amd64&distro=ubuntu-20.04&upstream=sysvinit"
+},
+{
+"purl": "pkg:deb/ubuntu/tar@1.30%2Bdfsg-7ubuntu0.20.04.4?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/ubuntu-keyring@2020.02.11.4?arch=all&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/util-linux@2.34-0.1ubuntu9.6?arch=amd64&distro=ubuntu-20.04"
+},
+{
+"purl": "pkg:deb/ubuntu/zlib1g@1%3A1.2.11.dfsg-2ubuntu1.5?arch=amd64&distro=ubuntu-20.04&upstream=zlib"
+}
+]
+}

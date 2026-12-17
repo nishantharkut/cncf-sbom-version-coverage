@@ -1,0 +1,6 @@
+data/sboms/
+data/cache-goproxy/
+data/*.log
+data/run-status.txt
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,1102 @@
+[
+ {
+  "key": "aeraki-mesh/1.4.1/aeraki-mesh_1_4_1_spdx.json",
+  "size": 1942954,
+  "modified": "2026-04-22T15:41:51.000Z"
+ },
+ {
+  "key": "agones/1.54.0/agones_1_54_0_spdx.json",
+  "size": 10258567,
+  "modified": "2026-04-22T16:10:39.000Z"
+ },
+ {
+  "key": "antrea/2.6.1/antrea_2_6_1_spdx.json",
+  "size": 4087307,
+  "modified": "2026-04-21T13:04:33.000Z"
+ },
+ {
+  "key": "argo-cd/3.3.0/argo-cd_3_3_0_spdx.json",
+  "size": 8256493,
+  "modified": "2026-03-13T14:33:00.000Z"
+ },
+ {
+  "key": "argo/3.4.1/argo_3_4_1_spdx.json",
+  "size": 1890302,
+  "modified": "2026-05-10T03:18:56.000Z"
+ },
+ {
+  "key": "armada/0.20.42/armada_0_20_42_spdx.json",
+  "size": 1603183,
+  "modified": "2026-05-03T03:55:32.000Z"
+ },
+ {
+  "key": "artifact-hub/1.22.0/artifact-hub_1_22_0_spdx.json",
+  "size": 5727497,
+  "modified": "2026-03-13T14:34:18.000Z"
+ },
+ {
+  "key": "athenz/1.12.37/athenz_1_12_37_spdx.json",
+  "size": 5787496,
+  "modified": "2026-04-21T13:05:35.000Z"
+ },
+ {
+  "key": "atlantis/0.43.0/atlantis_0_43_0_spdx.json",
+  "size": 1699141,
+  "modified": "2026-05-10T04:02:46.000Z"
+ },
+ {
+  "key": "backstage/1.50.4/backstage_1_50_4_spdx.json",
+  "size": 1011497,
+  "modified": "2026-05-03T03:33:26.000Z"
+ },
+ {
+  "key": "bank-vaults/1.32.1/bank-vaults_1_32_1_spdx.json",
+  "size": 1817204,
+  "modified": "2026-03-13T14:37:06.000Z"
+ },
+ {
+  "key": "bfe/1.8.2/bfe_1_8_2_spdx.json",
+  "size": 266009,
+  "modified": "2026-05-10T04:00:39.000Z"
+ },
+ {
+  "key": "bootc/1.15.2/bootc_1_15_2_spdx.json",
+  "size": 954471,
+  "modified": "2026-05-03T04:00:14.000Z"
+ },
+ {
+  "key": "bpfman/0.6.0/bpfman_0_6_0_spdx.json",
+  "size": 1174519,
+  "modified": "2026-04-22T16:00:56.000Z"
+ },
+ {
+  "key": "buildpacks/0.40.4/buildpacks_0_40_4_spdx.json",
+  "size": 225062,
+  "modified": "2026-05-03T03:34:13.000Z"
+ },
+ {
+  "key": "cadence-workflow/1.4.0/cadence-workflow_1_4_0_spdx.json",
+  "size": 4090572,
+  "modified": "2026-04-22T16:03:22.000Z"
+ },
+ {
+  "key": "capsule/0.12.4/capsule_0_12_4_spdx.json",
+  "size": 1113159,
+  "modified": "2026-03-13T14:40:00.000Z"
+ },
+ {
+  "key": "carina/0.14.0/carina_0_14_0_spdx.json",
+  "size": 1080404,
+  "modified": "2026-04-22T16:02:02.000Z"
+ },
+ {
+  "key": "cartography/0.136.0/cartography_0_136_0_spdx.json",
+  "size": 3249,
+  "modified": "2026-05-03T04:00:11.000Z"
+ },
+ {
+  "key": "carvel/0.54.0/carvel_0_54_0_spdx.json",
+  "size": 43681,
+  "modified": "2026-05-03T04:00:34.000Z"
+ },
+ {
+  "key": "cdk-for-kubernetes-cdk8s/0.33.0/cdk-for-kubernetes-cdk8s_0_33_0_spdx.json",
+  "size": 439908,
+  "modified": "2026-04-22T16:06:16.000Z"
+ },
+ {
+  "key": "cedar/4.10.0/cedar_4_10_0_spdx.json",
+  "size": 1009831,
+  "modified": "2026-04-26T04:07:40.000Z"
+ },
+ {
+  "key": "cert-manager/1.20.1/cert-manager_1_20_1_spdx.json",
+  "size": 2838738,
+  "modified": "2026-04-21T13:08:18.000Z"
+ },
+ {
+  "key": "chaos-mesh/2.8.2/chaos-mesh_2_8_2_spdx.json",
+  "size": 3196562,
+  "modified": "2026-04-21T13:08:31.000Z"
+ },
+ {
+  "key": "chaosblade/1.8.0/chaosblade_1_8_0_spdx.json",
+  "size": 974474,
+  "modified": "2026-03-13T14:43:57.000Z"
+ },
+ {
+  "key": "cilium/1.19.2/cilium_1_19_2_spdx.json",
+  "size": 29357823,
+  "modified": "2026-04-21T13:09:05.000Z"
+ },
+ {
+  "key": "cloud-custodian/0.9.50.0/cloud-custodian_0_9_50_0_spdx.json",
+  "size": 16855276,
+  "modified": "2026-04-22T14:16:49.000Z"
+ },
+ {
+  "key": "cloudevents/0.3/cloudevents_0_3_spdx.json",
+  "size": 47640,
+  "modified": "2026-04-22T12:21:44.000Z"
+ },
+ {
+  "key": "cloudnativepg/1.29.1/cloudnativepg_1_29_1_spdx.json",
+  "size": 650616,
+  "modified": "2026-05-10T04:08:10.000Z"
+ },
+ {
+  "key": "clusternet/0.18.1/clusternet_0_18_1_spdx.json",
+  "size": 1921312,
+  "modified": "2026-04-22T16:15:00.000Z"
+ },
+ {
+  "key": "clusterpedia/0.9.1-k8s1.32.13/clusterpedia_0_9_1-k8s1_32_13_spdx.json",
+  "size": 11182956,
+  "modified": "2026-04-22T16:25:35.000Z"
+ },
+ {
+  "key": "composefs/1.0.8/composefs_1_0_8_spdx.json",
+  "size": 140559,
+  "modified": "2026-04-22T16:13:43.000Z"
+ },
+ {
+  "key": "confidential-containers/0.20.0/confidential-containers_0_20_0_spdx.json",
+  "size": 3378,
+  "modified": "2026-05-10T04:09:20.000Z"
+ },
+ {
+  "key": "connect-rpc/1.19.2/connect-rpc_1_19_2_spdx.json",
+  "size": 155741,
+  "modified": "2026-04-26T04:13:30.000Z"
+ },
+ {
+  "key": "container-network-interface-cni/1.3.0/container-network-interface-cni_1_3_0_spdx.json",
+  "size": 134167,
+  "modified": "2026-04-22T14:16:02.000Z"
+ },
+ {
+  "key": "container2wasm/0.8.4/container2wasm_0_8_4_spdx.json",
+  "size": 459897,
+  "modified": "2026-04-21T13:10:34.000Z"
+ },
+ {
+  "key": "containerd/2.3.0/containerd_2_3_0_spdx.json",
+  "size": 596270,
+  "modified": "2026-05-03T03:14:24.000Z"
+ },
+ {
+  "key": "containerssh/0.6.0/containerssh_0_6_0_spdx.json",
+  "size": 1432697,
+  "modified": "2026-04-21T13:10:55.000Z"
+ },
+ {
+  "key": "contour/1.33.4/contour_1_33_4_spdx.json",
+  "size": 4024771,
+  "modified": "2026-04-26T03:39:50.000Z"
+ },
+ {
+  "key": "copa/0.14.0/copa_0_14_0_spdx.json",
+  "size": 978382,
+  "modified": "2026-05-10T04:11:04.000Z"
+ },
+ {
+  "key": "coredns/1.14.2/coredns_1_14_2_spdx.json",
+  "size": 2576965,
+  "modified": "2026-03-13T14:53:58.000Z"
+ },
+ {
+  "key": "cortex/1.21.0/cortex_1_21_0_spdx.json",
+  "size": 1187570,
+  "modified": "2026-05-03T03:38:16.000Z"
+ },
+ {
+  "key": "cozystack/1.3.3/cozystack_1_3_3_spdx.json",
+  "size": 1153091,
+  "modified": "2026-05-10T04:12:37.000Z"
+ },
+ {
+  "key": "cri-o/1.36.0/cri-o_1_36_0_spdx.json",
+  "size": 1309494,
+  "modified": "2026-05-10T03:21:02.000Z"
+ },
+ {
+  "key": "crossplane/2.2.0/crossplane_2_2_0_spdx.json",
+  "size": 3247629,
+  "modified": "2026-03-13T14:56:54.000Z"
+ },
+ {
+  "key": "cubefs/3.5.3/cubefs_3_5_3_spdx.json",
+  "size": 3374675,
+  "modified": "2026-04-22T12:39:59.000Z"
+ },
+ {
+  "key": "dalec/0.20.6/dalec_0_20_6_spdx.json",
+  "size": 389078,
+  "modified": "2026-05-03T04:07:21.000Z"
+ },
+ {
+  "key": "dapr/1.17.6/dapr_1_17_6_spdx.json",
+  "size": 569484,
+  "modified": "2026-05-03T03:18:23.000Z"
+ },
+ {
+  "key": "devfile/2.3.0/devfile_2_3_0_spdx.json",
+  "size": 3294674,
+  "modified": "2026-04-22T16:28:35.000Z"
+ },
+ {
+  "key": "devspace/6.3.20/devspace_6_3_20_spdx.json",
+  "size": 13534089,
+  "modified": "2026-04-22T16:41:43.000Z"
+ },
+ {
+  "key": "dex/2.45.1/dex_2_45_1_spdx.json",
+  "size": 1284846,
+  "modified": "2026-03-13T15:00:35.000Z"
+ },
+ {
+  "key": "distribution/3.1.1/distribution_3_1_1_spdx.json",
+  "size": 400913,
+  "modified": "2026-05-03T04:09:55.000Z"
+ },
+ {
+  "key": "dragonfly/2.4.3/dragonfly_2_4_3_spdx.json",
+  "size": 1735907,
+  "modified": "2026-04-21T13:14:28.000Z"
+ },
+ {
+  "key": "easegress/2.11.0/easegress_2_11_0_spdx.json",
+  "size": 3157876,
+  "modified": "2026-04-21T13:14:31.000Z"
+ },
+ {
+  "key": "emissary-ingress/4.0.1/emissary-ingress_4_0_1_spdx.json",
+  "size": 2114231,
+  "modified": "2026-04-22T14:25:39.000Z"
+ },
+ {
+  "key": "envoy/1.38.0/envoy_1_38_0_spdx.json",
+  "size": 16752096,
+  "modified": "2026-04-26T03:19:22.000Z"
+ },
+ {
+  "key": "eraser/1.4.1/eraser_1_4_1_spdx.json",
+  "size": 1317625,
+  "modified": "2026-04-22T16:38:36.000Z"
+ },
+ {
+  "key": "etcd/3.6.11/etcd_3_6_11_spdx.json",
+  "size": 972824,
+  "modified": "2026-05-03T03:19:45.000Z"
+ },
+ {
+  "key": "external-secrets/2.4.1/external-secrets_2_4_1_spdx.json",
+  "size": 1645908,
+  "modified": "2026-05-03T04:13:36.000Z"
+ },
+ {
+  "key": "falco/0.43.1/falco_0_43_1_spdx.json",
+  "size": 331017,
+  "modified": "2026-04-22T12:50:45.000Z"
+ },
+ {
+  "key": "fluentd/1.19.2/fluentd_1_19_2_spdx.json",
+  "size": 644635,
+  "modified": "2026-04-22T12:51:52.000Z"
+ },
+ {
+  "key": "fluid/1.0.8/fluid_1_0_8_spdx.json",
+  "size": 8437735,
+  "modified": "2026-04-22T14:40:34.000Z"
+ },
+ {
+  "key": "flux/2.8.3/flux_2_8_3_spdx.json",
+  "size": 2418310,
+  "modified": "2026-04-21T13:16:53.000Z"
+ },
+ {
+  "key": "grpc/1.80.0/grpc_1_80_0_spdx.json",
+  "size": 12323740,
+  "modified": "2026-04-22T14:31:23.000Z"
+ },
+ {
+  "key": "hami/2.9.0/hami_2_9_0_spdx.json",
+  "size": 765511,
+  "modified": "2026-05-10T04:16:46.000Z"
+ },
+ {
+  "key": "harbor/2.15.1/harbor_2_15_1_spdx.json",
+  "size": 4947080,
+  "modified": "2026-05-10T03:34:07.000Z"
+ },
+ {
+  "key": "headlamp/0.42.0/headlamp_0_42_0_spdx.json",
+  "size": 7858265,
+  "modified": "2026-05-10T04:25:02.000Z"
+ },
+ {
+  "key": "helm/4.1.3/helm_4_1_3_spdx.json",
+  "size": 3578967,
+  "modified": "2026-04-21T13:18:00.000Z"
+ },
+ {
+  "key": "hexa/0.5.0/hexa_0_5_0_spdx.json",
+  "size": 933272,
+  "modified": "2026-04-22T16:45:49.000Z"
+ },
+ {
+  "key": "higress/1.4.2/higress_1_4_2_spdx.json",
+  "size": 2900422,
+  "modified": "2026-04-22T16:52:39.000Z"
+ },
+ {
+  "key": "holmesgpt/0.28.0/holmesgpt_0_28_0_spdx.json",
+  "size": 737329,
+  "modified": "2026-05-10T04:19:40.000Z"
+ },
+ {
+  "key": "hwameistor/1.0.2/hwameistor_1_0_2_spdx.json",
+  "size": 11041855,
+  "modified": "2026-04-22T17:05:43.000Z"
+ },
+ {
+  "key": "hyperlight/0.15.0/hyperlight_0_15_0_spdx.json",
+  "size": 1289080,
+  "modified": "2026-05-10T04:20:21.000Z"
+ },
+ {
+  "key": "in-toto/3.1.0/in-toto_3_1_0_spdx.json",
+  "size": 55468,
+  "modified": "2026-05-10T03:23:32.000Z"
+ },
+ {
+  "key": "inclavare-containers/0.6.2/inclavare-containers_0_6_2_spdx.json",
+  "size": 7359975,
+  "modified": "2026-04-22T16:51:07.000Z"
+ },
+ {
+  "key": "inspektor-gadget/0.52.0/inspektor-gadget_0_52_0_spdx.json",
+  "size": 1563975,
+  "modified": "2026-05-10T04:22:07.000Z"
+ },
+ {
+  "key": "interlink/0.6.0/interlink_0_6_0_spdx.json",
+  "size": 974785,
+  "modified": "2026-04-22T16:55:31.000Z"
+ },
+ {
+  "key": "istio/1.29.1/istio_1_29_1_spdx.json",
+  "size": 8739505,
+  "modified": "2026-04-21T13:19:30.000Z"
+ },
+ {
+  "key": "jaeger/2.17.0/jaeger_2_17_0_spdx.json",
+  "size": 4633512,
+  "modified": "2026-04-21T13:19:43.000Z"
+ },
+ {
+  "key": "k0s/1.35.1k0s.1/k0s_1_35_1k0s_1_spdx.json",
+  "size": 3060069,
+  "modified": "2026-03-13T15:17:51.000Z"
+ },
+ {
+  "key": "k3s/1.36.0+k3s1/k3s_1_36_0+k3s1_spdx.json",
+  "size": 2537811,
+  "modified": "2026-05-10T04:24:05.000Z"
+ },
+ {
+  "key": "k8gb/0.19.0/k8gb_0_19_0_spdx.json",
+  "size": 1443649,
+  "modified": "2026-04-21T13:20:35.000Z"
+ },
+ {
+  "key": "k8sgpt/0.4.32/k8sgpt_0_4_32_spdx.json",
+  "size": 2211736,
+  "modified": "2026-04-26T04:29:57.000Z"
+ },
+ {
+  "key": "k8up/2.15.0/k8up_2_15_0_spdx.json",
+  "size": 1120416,
+  "modified": "2026-04-21T13:20:56.000Z"
+ },
+ {
+  "key": "kagent/0.9.2/kagent_0_9_2_spdx.json",
+  "size": 4648715,
+  "modified": "2026-05-10T04:28:46.000Z"
+ },
+ {
+  "key": "kai-scheduler/0.14.2/kai-scheduler_0_14_2_spdx.json",
+  "size": 1327024,
+  "modified": "2026-05-10T04:29:04.000Z"
+ },
+ {
+  "key": "kairos/4.0.3/kairos_4_0_3_spdx.json",
+  "size": 875022,
+  "modified": "2026-05-10T04:27:36.000Z"
+ },
+ {
+  "key": "kaito/0.9.3/kaito_0_9_3_spdx.json",
+  "size": 1820543,
+  "modified": "2026-04-21T13:22:37.000Z"
+ },
+ {
+  "key": "kanister/0.118.0/kanister_0_118_0_spdx.json",
+  "size": 2464370,
+  "modified": "2026-03-13T15:22:40.000Z"
+ },
+ {
+  "key": "karmada/1.17.2/karmada_1_17_2_spdx.json",
+  "size": 670890,
+  "modified": "2026-05-03T03:41:09.000Z"
+ },
+ {
+  "key": "kcl/0.11.2/kcl_0_11_2_spdx.json",
+  "size": 7431872,
+  "modified": "2026-04-22T17:13:03.000Z"
+ },
+ {
+  "key": "kcp/0.31.1/kcp_0_31_1_spdx.json",
+  "size": 839218,
+  "modified": "2026-05-03T04:23:59.000Z"
+ },
+ {
+  "key": "keda/2.19.0/keda_2_19_0_spdx.json",
+  "size": 23953428,
+  "modified": "2026-03-13T15:25:48.000Z"
+ },
+ {
+  "key": "kepler/0.11.4/kepler_0_11_4_spdx.json",
+  "size": 1129492,
+  "modified": "2026-04-22T17:18:16.000Z"
+ },
+ {
+  "key": "keycloak/26.6.1/keycloak_26_6_1_spdx.json",
+  "size": 15867781,
+  "modified": "2026-04-22T14:37:49.000Z"
+ },
+ {
+  "key": "keylime/7.14.2/keylime_7_14_2_spdx.json",
+  "size": 42778,
+  "modified": "2026-05-10T04:30:49.000Z"
+ },
+ {
+  "key": "kgateway/2.2.4/kgateway_2_2_4_spdx.json",
+  "size": 4549334,
+  "modified": "2026-05-10T04:33:46.000Z"
+ },
+ {
+  "key": "kitops/1.12.0/kitops_1_12_0_spdx.json",
+  "size": 882494,
+  "modified": "2026-04-21T13:24:31.000Z"
+ },
+ {
+  "key": "kmesh/1.2.0/kmesh_1_2_0_spdx.json",
+  "size": 2179581,
+  "modified": "2026-04-22T17:27:45.000Z"
+ },
+ {
+  "key": "knative/knative-v1.22.0/knative_knative-v1_22_0_spdx.json",
+  "size": 550056,
+  "modified": "2026-05-03T03:24:18.000Z"
+ },
+ {
+  "key": "ko/0.18.1/ko_0_18_1_spdx.json",
+  "size": 1612779,
+  "modified": "2026-03-13T15:30:39.000Z"
+ },
+ {
+  "key": "konveyor/0.9.2/konveyor_0_9_2_spdx.json",
+  "size": 155423,
+  "modified": "2026-04-22T17:24:13.000Z"
+ },
+ {
+  "key": "koordinator/1.7.0/koordinator_1_7_0_spdx.json",
+  "size": 3827591,
+  "modified": "2026-04-22T17:35:01.000Z"
+ },
+ {
+  "key": "kpt/porch/kpt_porch_spdx.json",
+  "size": 4023027,
+  "modified": "2026-03-13T15:31:34.000Z"
+ },
+ {
+  "key": "krkn/5.0.3/krkn_5_0_3_spdx.json",
+  "size": 411139,
+  "modified": "2026-04-22T17:28:04.000Z"
+ },
+ {
+  "key": "kserve/0.18.0/kserve_0_18_0_spdx.json",
+  "size": 1484437,
+  "modified": "2026-05-03T03:42:20.000Z"
+ },
+ {
+  "key": "kuadrant/1.4.3/kuadrant_1_4_3_spdx.json",
+  "size": 1702161,
+  "modified": "2026-04-21T13:26:08.000Z"
+ },
+ {
+  "key": "kuasar/1.0.1/kuasar_1_0_1_spdx.json",
+  "size": 330488,
+  "modified": "2026-04-22T17:33:22.000Z"
+ },
+ {
+  "key": "kube-burner/2.5.1/kube-burner_2_5_1_spdx.json",
+  "size": 921230,
+  "modified": "2026-04-22T17:35:47.000Z"
+ },
+ {
+  "key": "kube-ovn/1.15.8/kube-ovn_1_15_8_spdx.json",
+  "size": 2343069,
+  "modified": "2026-04-21T13:26:59.000Z"
+ },
+ {
+  "key": "kube-rs/3.1.0/kube-rs_3_1_0_spdx.json",
+  "size": 244981,
+  "modified": "2026-04-22T17:36:32.000Z"
+ },
+ {
+  "key": "kube-vip/1.1.2/kube-vip_1_1_2_spdx.json",
+  "size": 891484,
+  "modified": "2026-04-21T13:27:27.000Z"
+ },
+ {
+  "key": "kubean/0.34.2/kubean_0_34_2_spdx.json",
+  "size": 966464,
+  "modified": "2026-05-10T04:38:59.000Z"
+ },
+ {
+  "key": "kubearmor/1.7.0/kubearmor_1_7_0_spdx.json",
+  "size": 1707244,
+  "modified": "2026-05-10T04:39:16.000Z"
+ },
+ {
+  "key": "kubeclipper/1.5.0/kubeclipper_1_5_0_spdx.json",
+  "size": 2347929,
+  "modified": "2026-04-22T17:44:44.000Z"
+ },
+ {
+  "key": "kubeedge/1.23.0/kubeedge_1_23_0_spdx.json",
+  "size": 18967823,
+  "modified": "2026-04-22T13:24:01.000Z"
+ },
+ {
+  "key": "kubeelasti/0.1.23/kubeelasti_0_1_23_spdx.json",
+  "size": 230378,
+  "modified": "2026-05-03T04:32:35.000Z"
+ },
+ {
+  "key": "kubefleet/0.2.2/kubefleet_0_2_2_spdx.json",
+  "size": 1547145,
+  "modified": "2026-04-22T17:47:00.000Z"
+ },
+ {
+  "key": "kubeflow/1.10.0/kubeflow_1_10_0_spdx.json",
+  "size": 2027498,
+  "modified": "2026-04-22T14:44:14.000Z"
+ },
+ {
+  "key": "kuberhealthy/2.7.1/kuberhealthy_2_7_1_spdx.json",
+  "size": 808861,
+  "modified": "2026-04-22T17:48:07.000Z"
+ },
+ {
+  "key": "kubernetes/1.35.3/kubernetes_1_35_3_spdx.json",
+  "size": 36522169,
+  "modified": "2026-04-21T13:29:18.000Z"
+ },
+ {
+  "key": "kubescape/4.0.8/kubescape_4_0_8_spdx.json",
+  "size": 4174587,
+  "modified": "2026-05-10T03:48:13.000Z"
+ },
+ {
+  "key": "kubeslice/kubeslice-controller-1.5.0/kubeslice_kubeslice-controller-1_5_0_spdx.json",
+  "size": 421157,
+  "modified": "2026-04-22T17:46:36.000Z"
+ },
+ {
+  "key": "kubestellar/0.29.0/kubestellar_0_29_0_spdx.json",
+  "size": 1473398,
+  "modified": "2026-04-22T17:51:49.000Z"
+ },
+ {
+  "key": "kubevela/1.10.8/kubevela_1_10_8_spdx.json",
+  "size": 4303414,
+  "modified": "2026-04-22T14:55:11.000Z"
+ },
+ {
+  "key": "kubevirt/1.8.2/kubevirt_1_8_2_spdx.json",
+  "size": 15474150,
+  "modified": "2026-04-26T03:52:42.000Z"
+ },
+ {
+  "key": "kubewarden/1.35.0/kubewarden_1_35_0_spdx.json",
+  "size": 2635897,
+  "modified": "2026-05-03T04:37:53.000Z"
+ },
+ {
+  "key": "kudo/0.19.0/kudo_0_19_0_spdx.json",
+  "size": 1755655,
+  "modified": "2026-04-22T17:53:12.000Z"
+ },
+ {
+  "key": "kuma/2.13.5/kuma_2_13_5_spdx.json",
+  "size": 944555,
+  "modified": "2026-05-03T04:38:55.000Z"
+ },
+ {
+  "key": "kured/1.21.0/kured_1_21_0_spdx.json",
+  "size": 589563,
+  "modified": "2026-04-22T17:55:37.000Z"
+ },
+ {
+  "key": "kusionstack/0.15.0/kusionstack_0_15_0_spdx.json",
+  "size": 3557660,
+  "modified": "2026-04-22T18:01:53.000Z"
+ },
+ {
+  "key": "kyverno/1.18.0/kyverno_1_18_0_spdx.json",
+  "size": 1680409,
+  "modified": "2026-05-03T03:27:20.000Z"
+ },
+ {
+  "key": "lima/2.1.1/lima_2_1_1_spdx.json",
+  "size": 1247299,
+  "modified": "2026-04-21T13:31:57.000Z"
+ },
+ {
+  "key": "linkerd/edge-26.5.1/linkerd_edge-26_5_1_spdx.json",
+  "size": 1468282,
+  "modified": "2026-05-03T03:27:27.000Z"
+ },
+ {
+  "key": "litmus/3.28.0/litmus_3_28_0_spdx.json",
+  "size": 3301918,
+  "modified": "2026-04-22T15:04:17.000Z"
+ },
+ {
+  "key": "logging-operator-kube-logging/6.4.0/logging-operator-kube-logging_6_4_0_spdx.json",
+  "size": 2000036,
+  "modified": "2026-03-13T15:52:33.000Z"
+ },
+ {
+  "key": "longhorn/1.11.2/longhorn_1_11_2_spdx.json",
+  "size": 3348,
+  "modified": "2026-05-10T03:45:38.000Z"
+ },
+ {
+  "key": "loxilb/0.9.8.5/loxilb_0_9_8_5_spdx.json",
+  "size": 3030511,
+  "modified": "2026-04-22T17:58:50.000Z"
+ },
+ {
+  "key": "meshery/0.8.206/meshery_0_8_206_spdx.json",
+  "size": 102173400,
+  "modified": "2026-03-13T15:55:43.000Z"
+ },
+ {
+  "key": "metal/0.12.2/metal_0_12_2_spdx.json",
+  "size": 1241955,
+  "modified": "2026-03-13T15:56:22.000Z"
+ },
+ {
+  "key": "metal3-io/0.13.0/metal3-io_0_13_0_spdx.json",
+  "size": 974094,
+  "modified": "2026-05-10T03:46:21.000Z"
+ },
+ {
+  "key": "metallb/0.15.3/metallb_0_15_3_spdx.json",
+  "size": 2034986,
+  "modified": "2026-03-13T15:56:34.000Z"
+ },
+ {
+  "key": "microcks/1.14.0/microcks_1_14_0_spdx.json",
+  "size": 919499,
+  "modified": "2026-05-03T04:40:53.000Z"
+ },
+ {
+  "key": "modelpack/0.0.7/modelpack_0_0_7_spdx.json",
+  "size": 16772,
+  "modified": "2026-05-10T04:45:41.000Z"
+ },
+ {
+  "key": "nats/2.14.0/nats_2_14_0_spdx.json",
+  "size": 31758,
+  "modified": "2026-05-03T03:45:20.000Z"
+ },
+ {
+  "key": "network-service-mesh/1.18.0/network-service-mesh_1_18_0_spdx.json",
+  "size": 116859,
+  "modified": "2026-04-22T18:08:10.000Z"
+ },
+ {
+  "key": "nmstate/2.2.60/nmstate_2_2_60_spdx.json",
+  "size": 870483,
+  "modified": "2026-04-26T04:56:39.000Z"
+ },
+ {
+  "key": "notary-project/1.3.2/notary-project_1_3_2_spdx.json",
+  "size": 508548,
+  "modified": "2026-04-22T15:10:10.000Z"
+ },
+ {
+  "key": "oauth2-proxy/7.15.1/oauth2-proxy_7_15_1_spdx.json",
+  "size": 1328290,
+  "modified": "2026-04-21T13:34:39.000Z"
+ },
+ {
+  "key": "open-cluster-management/1.3.0/open-cluster-management_1_3_0_spdx.json",
+  "size": 1153906,
+  "modified": "2026-05-10T04:48:23.000Z"
+ },
+ {
+  "key": "open-policy-agent-opa/1.16.1/open-policy-agent-opa_1_16_1_spdx.json",
+  "size": 4445195,
+  "modified": "2026-05-03T03:32:48.000Z"
+ },
+ {
+  "key": "open-policy-containers/0.3.5/open-policy-containers_0_3_5_spdx.json",
+  "size": 748465,
+  "modified": "2026-04-21T13:35:19.000Z"
+ },
+ {
+  "key": "openchoreo/1.0.1-hotfix.1/openchoreo_1_0_1-hotfix_1_spdx.json",
+  "size": 2846072,
+  "modified": "2026-04-22T18:16:46.000Z"
+ },
+ {
+  "key": "opencost/1.120.1/opencost_1_120_1_spdx.json",
+  "size": 781088,
+  "modified": "2026-05-03T03:46:39.000Z"
+ },
+ {
+  "key": "openebs/4.4.0/openebs_4_4_0_spdx.json",
+  "size": 204556,
+  "modified": "2026-04-22T18:13:55.000Z"
+ },
+ {
+  "key": "openeverest/1.15.2/openeverest_1_15_2_spdx.json",
+  "size": 5119021,
+  "modified": "2026-05-10T04:53:42.000Z"
+ },
+ {
+  "key": "openfeature/0.8.0/openfeature_0_8_0_spdx.json",
+  "size": 41521,
+  "modified": "2026-04-22T15:12:49.000Z"
+ },
+ {
+  "key": "openfga/1.15.1/openfga_1_15_1_spdx.json",
+  "size": 732564,
+  "modified": "2026-05-10T03:50:22.000Z"
+ },
+ {
+  "key": "openfunction/1.2.0/openfunction_1_2_0_spdx.json",
+  "size": 911829,
+  "modified": "2026-04-22T18:21:14.000Z"
+ },
+ {
+  "key": "opengemini/1.5.2/opengemini_1_5_2_spdx.json",
+  "size": 2541665,
+  "modified": "2026-04-22T18:23:07.000Z"
+ },
+ {
+  "key": "openkruise/1.8.3/openkruise_1_8_3_spdx.json",
+  "size": 2215422,
+  "modified": "2026-04-22T15:21:42.000Z"
+ },
+ {
+  "key": "opentofu/1.11.5/opentofu_1_11_5_spdx.json",
+  "size": 7876975,
+  "modified": "2026-03-13T16:06:11.000Z"
+ },
+ {
+  "key": "openyurt/1.7.0/openyurt_1_7_0_spdx.json",
+  "size": 989880,
+  "modified": "2026-05-10T03:51:32.000Z"
+ },
+ {
+  "key": "operator-framework/1.42.2/operator-framework_1_42_2_spdx.json",
+  "size": 2807414,
+  "modified": "2026-04-21T13:37:20.000Z"
+ },
+ {
+  "key": "operator-sdk/1.42.0/operator-sdk_1_42_0_spdx.json",
+  "size": 2811526,
+  "modified": "2026-03-13T16:07:32.000Z"
+ },
+ {
+  "key": "oras/1.3.1/oras_1_3_1_spdx.json",
+  "size": 568212,
+  "modified": "2026-04-21T13:37:33.000Z"
+ },
+ {
+  "key": "oscal-compass/4.0.2/oscal-compass_4_0_2_spdx.json",
+  "size": 1904028,
+  "modified": "2026-04-22T18:27:46.000Z"
+ },
+ {
+  "key": "ovn-kubernetes/1.3.0/ovn-kubernetes_1_3_0_spdx.json",
+  "size": 1327398,
+  "modified": "2026-05-10T04:54:45.000Z"
+ },
+ {
+  "key": "oxia/0.16.3/oxia_0_16_3_spdx.json",
+  "size": 527985,
+  "modified": "2026-04-22T18:31:44.000Z"
+ },
+ {
+  "key": "paralus/0.3.0/paralus_0_3_0_spdx.json",
+  "size": 1788306,
+  "modified": "2026-03-13T16:09:49.000Z"
+ },
+ {
+  "key": "parsec/1.5.0/parsec_1_5_0_spdx.json",
+  "size": 920071,
+  "modified": "2026-05-03T04:50:50.000Z"
+ },
+ {
+  "key": "perses/0.53.1/perses_0_53_1_spdx.json",
+  "size": 2776565,
+  "modified": "2026-04-21T13:38:28.000Z"
+ },
+ {
+  "key": "pipecd/0.55.0/pipecd_0_55_0_spdx.json",
+  "size": 16278726,
+  "modified": "2026-03-13T16:11:21.000Z"
+ },
+ {
+  "key": "piraeus-datastore/2.10.6/piraeus-datastore_2_10_6_spdx.json",
+  "size": 632289,
+  "modified": "2026-05-10T04:57:09.000Z"
+ },
+ {
+  "key": "pixie/release/pixie_release_spdx.json",
+  "size": 7359743,
+  "modified": "2026-03-13T16:11:50.000Z"
+ },
+ {
+  "key": "podman-container-tools/5.8.2/podman-container-tools_5_8_2_spdx.json",
+  "size": 12900258,
+  "modified": "2026-04-22T18:59:20.000Z"
+ },
+ {
+  "key": "podman-desktop/1.26.2/podman-desktop_1_26_2_spdx.json",
+  "size": 4141061,
+  "modified": "2026-04-22T18:55:19.000Z"
+ },
+ {
+  "key": "podman/5.7.1/podman_5_7_1_spdx.json",
+  "size": 12831842,
+  "modified": "2026-03-13T16:13:25.000Z"
+ },
+ {
+  "key": "porter/1.4.0/porter_1_4_0_spdx.json",
+  "size": 3403392,
+  "modified": "2026-04-22T19:02:40.000Z"
+ },
+ {
+  "key": "prometheus/3.11.3/prometheus_3_11_3_spdx.json",
+  "size": 1775159,
+  "modified": "2026-05-03T03:30:12.000Z"
+ },
+ {
+  "key": "radius/0.56.1/radius_0_56_1_spdx.json",
+  "size": 6375431,
+  "modified": "2026-04-21T13:39:52.000Z"
+ },
+ {
+  "key": "ratify/1.4.0/ratify_1_4_0_spdx.json",
+  "size": 2904312,
+  "modified": "2026-04-22T19:09:30.000Z"
+ },
+ {
+  "key": "rook/1.19.5/rook_1_19_5_spdx.json",
+  "size": 595948,
+  "modified": "2026-05-03T03:28:18.000Z"
+ },
+ {
+  "key": "runme-notebooks/3.16.11/runme-notebooks_3_16_11_spdx.json",
+  "size": 832019,
+  "modified": "2026-05-03T04:56:27.000Z"
+ },
+ {
+  "key": "schemahero/0.24.0/schemahero_0_24_0_spdx.json",
+  "size": 2484574,
+  "modified": "2026-04-21T13:40:48.000Z"
+ },
+ {
+  "key": "score/0.4.0/score_0_4_0_spdx.json",
+  "size": 59374,
+  "modified": "2026-04-22T19:12:54.000Z"
+ },
+ {
+  "key": "sermant/2.3.0/sermant_2_3_0_spdx.json",
+  "size": 5218493,
+  "modified": "2026-04-22T19:16:46.000Z"
+ },
+ {
+  "key": "serverless-devs/3.1.10/serverless-devs_3_1_10_spdx.json",
+  "size": 372110,
+  "modified": "2026-04-22T19:16:45.000Z"
+ },
+ {
+  "key": "serverless-workflow/1.0.0/serverless-workflow_1_0_0_spdx.json",
+  "size": 146933,
+  "modified": "2026-04-22T19:18:27.000Z"
+ },
+ {
+  "key": "shipwright/0.19.3/shipwright_0_19_3_spdx.json",
+  "size": 719796,
+  "modified": "2026-05-10T05:03:34.000Z"
+ },
+ {
+  "key": "slimfaas/0.72.0/slimfaas_0_72_0_spdx.json",
+  "size": 2337956,
+  "modified": "2026-05-03T05:04:13.000Z"
+ },
+ {
+  "key": "slimtoolkit/1.40.11/slimtoolkit_1_40_11_spdx.json",
+  "size": 7346896,
+  "modified": "2026-04-22T19:28:47.000Z"
+ },
+ {
+  "key": "sops/3.13.0/sops_3_13_0_spdx.json",
+  "size": 829029,
+  "modified": "2026-05-10T05:04:28.000Z"
+ },
+ {
+  "key": "spiderpool/1.1.2/spiderpool_1_1_2_spdx.json",
+  "size": 555572,
+  "modified": "2026-05-03T05:01:17.000Z"
+ },
+ {
+  "key": "spin/4.0.0/spin_4_0_0_spdx.json",
+  "size": 1465511,
+  "modified": "2026-04-26T05:20:11.000Z"
+ },
+ {
+  "key": "spinkube/0.6.1/spinkube_0_6_1_spdx.json",
+  "size": 919598,
+  "modified": "2026-04-22T19:34:45.000Z"
+ },
+ {
+  "key": "spire/1.14.6/spire_1_14_6_spdx.json",
+  "size": 1239561,
+  "modified": "2026-05-03T03:31:09.000Z"
+ },
+ {
+  "key": "stacker/1.2.0/stacker_1_2_0_spdx.json",
+  "size": 1279320,
+  "modified": "2026-04-21T13:43:05.000Z"
+ },
+ {
+  "key": "strimzi/1.0.0/strimzi_1_0_0_spdx.json",
+  "size": 681997,
+  "modified": "2026-05-03T03:50:29.000Z"
+ },
+ {
+  "key": "submariner/0.23.1/submariner_0_23_1_spdx.json",
+  "size": 1064945,
+  "modified": "2026-04-21T13:43:29.000Z"
+ },
+ {
+  "key": "telepresence/2.27.3/telepresence_2_27_3_spdx.json",
+  "size": 2427929,
+  "modified": "2026-04-21T15:38:17.000Z"
+ },
+ {
+  "key": "thanos/0.41.0/thanos_0_41_0_spdx.json",
+  "size": 3553715,
+  "modified": "2026-03-14T00:44:24.000Z"
+ },
+ {
+  "key": "the-update-framework-tuf/6.0.0/the-update-framework-tuf_6_0_0_spdx.json",
+  "size": 193704,
+  "modified": "2026-04-22T13:54:59.000Z"
+ },
+ {
+  "key": "tikv/8.5.6/tikv_8_5_6_spdx.json",
+  "size": 1741094,
+  "modified": "2026-04-22T13:58:38.000Z"
+ },
+ {
+  "key": "tinkerbell/0.23.0/tinkerbell_0_23_0_spdx.json",
+  "size": 1778937,
+  "modified": "2026-04-21T15:38:53.000Z"
+ },
+ {
+  "key": "tokenetes/1.0.1/tokenetes_1_0_1_spdx.json",
+  "size": 39784,
+  "modified": "2026-04-22T19:48:16.000Z"
+ },
+ {
+  "key": "tremor/0.12.4/tremor_0_12_4_spdx.json",
+  "size": 2799188,
+  "modified": "2026-04-22T19:49:53.000Z"
+ },
+ {
+  "key": "trickster/2.0.1/trickster_2_0_1_spdx.json",
+  "size": 1354225,
+  "modified": "2026-03-14T00:47:01.000Z"
+ },
+ {
+  "key": "urunc/0.7.0/urunc_0_7_0_spdx.json",
+  "size": 671367,
+  "modified": "2026-04-22T19:52:44.000Z"
+ },
+ {
+  "key": "vineyard/0.24.4/vineyard_0_24_4_spdx.json",
+  "size": 1829909,
+  "modified": "2026-04-22T19:51:51.000Z"
+ },
+ {
+  "key": "virtual-kubelet/1.12.0/virtual-kubelet_1_12_0_spdx.json",
+  "size": 1088182,
+  "modified": "2026-03-14T00:47:53.000Z"
+ },
+ {
+  "key": "visual-studio-code-kubernetes-tools/1.3.29/visual-studio-code-kubernetes-tools_1_3_29_spdx.json",
+  "size": 369245,
+  "modified": "2026-04-22T19:56:36.000Z"
+ },
+ {
+  "key": "vitess/24.0.1/vitess_24_0_1_spdx.json",
+  "size": 4191204,
+  "modified": "2026-05-10T03:46:19.000Z"
+ },
+ {
+  "key": "volcano-kthena/0.4.0/volcano-kthena_0_4_0_spdx.json",
+  "size": 2163703,
+  "modified": "2026-04-26T03:58:08.000Z"
+ },
+ {
+  "key": "volcano/1.14.2/volcano_1_14_2_spdx.json",
+  "size": 943533,
+  "modified": "2026-05-10T03:56:55.000Z"
+ },
+ {
+  "key": "wasmcloud/2.1.0/wasmcloud_2_1_0_spdx.json",
+  "size": 4364591,
+  "modified": "2026-05-10T04:06:08.000Z"
+ },
+ {
+  "key": "wasmedge-runtime/0.16.3/wasmedge-runtime_0_16_3_spdx.json",
+  "size": 16214,
+  "modified": "2026-05-10T05:11:18.000Z"
+ },
+ {
+  "key": "werf/2.67.2/werf_2_67_2_spdx.json",
+  "size": 5546593,
+  "modified": "2026-04-22T20:08:47.000Z"
+ },
+ {
+  "key": "youki/0.6.0/youki_0_6_0_spdx.json",
+  "size": 515571,
+  "modified": "2026-04-22T20:01:58.000Z"
+ },
+ {
+  "key": "zot/2.1.15/zot_2_1_15_spdx.json",
+  "size": 4854384,
+  "modified": "2026-04-21T15:40:59.000Z"
+ }
+]

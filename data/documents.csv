@@ -1,0 +1,221 @@
+project,file,creators,packages
+aeraki-mesh,aeraki-mesh__1.4.1__aeraki-mesh_1_4_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,186
+agones,agones__1.54.0__agones_1_54_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,115
+antrea,antrea__2.6.1__antrea_2_6_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,228
+argo-cd,argo-cd__3.3.0__argo-cd_3_3_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,287
+argo,argo__3.4.1__argo_3_4_1_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/argoproj/argo-cd.git,521
+armada,armada__0.20.42__armada_0_20_42_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,609
+artifact-hub,artifact-hub__1.22.0__artifact-hub_1_22_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,364
+athenz,athenz__1.12.37__athenz_1_12_37_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,101
+atlantis,atlantis__0.43.0__atlantis_0_43_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/runatlantis/atlantis.git,610
+backstage,backstage__1.50.4__backstage_1_50_4_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,573
+bank-vaults,bank-vaults__1.32.1__bank-vaults_1_32_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,190
+bfe,bfe__1.8.2__bfe_1_8_2_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/bfenetworks/bfe.git,79
+bootc,bootc__1.15.2__bootc_1_15_2_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,381
+bpfman,bpfman__0.6.0__bpfman_0_6_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,59
+buildpacks,buildpacks__0.40.4__buildpacks_0_40_4_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,78
+cadence-workflow,cadence-workflow__1.4.0__cadence-workflow_1_4_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,141
+capsule,capsule__0.12.4__capsule_0_12_4_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,77
+carina,carina__0.14.0__carina_0_14_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,102
+cartography,cartography__0.136.0__cartography_0_136_0_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,1
+carvel,carvel__0.54.0__carvel_0_54_0_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,15
+cdk-for-kubernetes-cdk8s,cdk-for-kubernetes-cdk8s__0.33.0__cdk-for-kubernetes-cdk8s_0_33_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+cedar,cedar__4.10.0__cedar_4_10_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+cert-manager,cert-manager__1.20.1__cert-manager_1_20_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,176
+chaos-mesh,chaos-mesh__2.8.2__chaos-mesh_2_8_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,258
+chaosblade,chaosblade__1.8.0__chaosblade_1_8_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,113
+cilium,cilium__1.19.2__cilium_1_19_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,256
+cloud-custodian,cloud-custodian__0.9.50.0__cloud-custodian_0_9_50_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+cloudevents,cloudevents__0.3__cloudevents_0_3_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+cloudnativepg,cloudnativepg__1.29.1__cloudnativepg_1_29_1_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/cloudnative-pg/cloudnative-pg.git,158
+clusternet,clusternet__0.18.1__clusternet_0_18_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,175
+clusterpedia,clusterpedia__0.9.1-k8s1.32.13__clusterpedia_0_9_1-k8s1_32_13_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,142
+composefs,composefs__1.0.8__composefs_1_0_8_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+confidential-containers,confidential-containers__0.20.0__confidential-containers_0_20_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/confidential-containers/confidential-containers.git,1
+connect-rpc,connect-rpc__1.19.2__connect-rpc_1_19_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,3
+container-network-interface-cni,container-network-interface-cni__1.3.0__container-network-interface-cni_1_3_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,3
+container2wasm,container2wasm__0.8.4__container2wasm_0_8_4_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,41
+containerd,containerd__2.3.0__containerd_2_3_0_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,209
+containerssh,containerssh__0.6.0__containerssh_0_6_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,127
+contour,contour__1.33.4__contour_1_33_4_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,82
+copa,copa__0.14.0__copa_0_14_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/project-copacetic/copacetic.git,233
+coredns,coredns__1.14.2__coredns_1_14_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,180
+cortex,cortex__1.21.0__cortex_1_21_0_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,409
+cozystack,cozystack__1.3.3__cozystack_1_3_3_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/cozystack/cozystack.git,260
+cri-o,cri-o__1.36.0__cri-o_1_36_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/cri-o/cri-o.git,301
+crossplane,crossplane__2.2.0__crossplane_2_2_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,251
+cubefs,cubefs__3.5.3__cubefs_3_5_3_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,94
+dalec,dalec__0.20.6__dalec_0_20_6_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,138
+dapr,dapr__1.17.6__dapr_1_17_6_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,191
+devfile,devfile__2.3.0__devfile_2_3_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,36
+devspace,devspace__6.3.20__devspace_6_3_20_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,197
+dex,dex__2.45.1__dex_2_45_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,111
+distribution,distribution__3.1.1__distribution_3_1_1_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,138
+dragonfly,dragonfly__2.4.3__dragonfly_2_4_3_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,191
+easegress,easegress__2.11.0__easegress_2_11_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,319
+emissary-ingress,emissary-ingress__4.0.1__emissary-ingress_4_0_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,142
+envoy,envoy__1.38.0__envoy_1_38_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,2
+eraser,eraser__1.4.1__eraser_1_4_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,110
+etcd,etcd__3.6.11__etcd_3_6_11_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,339
+external-secrets,external-secrets__2.4.1__external-secrets_2_4_1_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,573
+falco,falco__0.43.1__falco_0_43_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+fluentd,fluentd__1.19.2__fluentd_1_19_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+fluid,fluid__1.0.8__fluid_1_0_8_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,79
+flux,flux__2.8.3__flux_2_8_3_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,214
+grpc,grpc__1.80.0__grpc_1_80_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+hami,hami__2.9.0__hami_2_9_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/Project-HAMi/HAMi.git,170
+harbor,harbor__2.15.1__harbor_2_15_1_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/goharbor/harbor.git,1786
+headlamp,headlamp__0.42.0__headlamp_0_42_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/kubernetes-sigs/headlamp.git,2829
+helm,helm__4.1.3__helm_4_1_3_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,163
+hexa,hexa__0.5.0__hexa_0_5_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,72
+higress,higress__1.4.2__higress_1_4_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,229
+holmesgpt,holmesgpt__0.28.0__holmesgpt_0_28_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/HolmesGPT/holmesgpt.git,285
+hwameistor,hwameistor__1.0.2__hwameistor_1_0_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,148
+hyperlight,hyperlight__0.15.0__hyperlight_0_15_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/hyperlight-dev/hyperlight.git,488
+in-toto,in-toto__3.1.0__in-toto_3_1_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/in-toto/in-toto.git,23
+inclavare-containers,inclavare-containers__0.6.2__inclavare-containers_0_6_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+inspektor-gadget,inspektor-gadget__0.52.0__inspektor-gadget_0_52_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/inspektor-gadget/inspektor-gadget.git,376
+interlink,interlink__0.6.0__interlink_0_6_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,85
+istio,istio__1.29.1__istio_1_29_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,219
+jaeger,jaeger__2.17.0__jaeger_2_17_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,321
+k0s,k0s__1.35.1k0s.1__k0s_1_35_1k0s_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,257
+k3s,k3s__1.36.0+k3s1__k3s_1_36_0+k3s1_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/k3s-io/k3s.git,514
+k8gb,k8gb__0.19.0__k8gb_0_19_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,101
+k8sgpt,k8sgpt__0.4.32__k8sgpt_0_4_32_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,253
+k8up,k8up__2.15.0__k8up_2_15_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,87
+kagent,kagent__0.9.2__kagent_0_9_2_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/kagent-dev/kagent.git,1561
+kai-scheduler,kai-scheduler__0.14.2__kai-scheduler_0_14_2_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/kai-scheduler/KAI-Scheduler.git,226
+kairos,kairos__4.0.3__kairos_4_0_3_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/kairos-io/kairos.git,206
+kaito,kaito__0.9.3__kaito_0_9_3_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,124
+kanister,kanister__0.118.0__kanister_0_118_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,222
+karmada,karmada__1.17.2__karmada_1_17_2_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,236
+kcl,kcl__0.11.2__kcl_0_11_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+kcp,kcp__0.31.1__kcp_0_31_1_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,292
+keda,keda__2.19.0__keda_2_19_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,317
+kepler,kepler__0.11.4__kepler_0_11_4_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,85
+keycloak,keycloak__26.6.1__keycloak_26_6_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+keylime,keylime__7.14.2__keylime_7_14_2_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/keylime/keylime.git,24
+kgateway,kgateway__2.2.4__kgateway_2_2_4_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/kgateway-dev/kgateway.git,1023
+kitops,kitops__1.12.0__kitops_1_12_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,41
+kmesh,kmesh__1.2.0__kmesh_1_2_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,161
+knative,knative__knative-v1.22.0__knative_knative-v1_22_0_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,191
+ko,ko__0.18.1__ko_0_18_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,158
+konveyor,konveyor__0.9.2__konveyor_0_9_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+koordinator,koordinator__1.7.0__koordinator_1_7_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,220
+kpt,kpt__porch__kpt_porch_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,113
+krkn,krkn__5.0.3__krkn_5_0_3_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+kserve,kserve__0.18.0__kserve_0_18_0_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,535
+kuadrant,kuadrant__1.4.3__kuadrant_1_4_3_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,109
+kuasar,kuasar__1.0.1__kuasar_1_0_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+kube-burner,kube-burner__2.5.1__kube-burner_2_5_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,84
+kube-ovn,kube-ovn__1.15.8__kube-ovn_1_15_8_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,188
+kube-rs,kube-rs__3.1.0__kube-rs_3_1_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+kube-vip,kube-vip__1.1.2__kube-vip_1_1_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,113
+kubean,kubean__0.34.2__kubean_0_34_2_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/kubean-io/kubean.git,241
+kubearmor,kubearmor__1.7.0__kubearmor_1_7_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/kubearmor/kubearmor.git,388
+kubeclipper,kubeclipper__1.5.0__kubeclipper_1_5_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,210
+kubeedge,kubeedge__1.23.0__kubeedge_1_23_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,235
+kubeelasti,kubeelasti__0.1.23__kubeelasti_0_1_23_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,82
+kubefleet,kubefleet__0.2.2__kubefleet_0_2_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,116
+kubeflow,kubeflow__1.10.0__kubeflow_1_10_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+kuberhealthy,kuberhealthy__2.7.1__kuberhealthy_2_7_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,63
+kubernetes,kubernetes__1.35.3__kubernetes_1_35_3_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,170
+kubescape,kubescape__4.0.8__kubescape_4_0_8_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/kubescape/kubescape.git,779
+kubeslice,kubeslice__kubeslice-controller-1.5.0__kubeslice_kubeslice-controller-1_5_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+kubestellar,kubestellar__0.29.0__kubestellar_0_29_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,104
+kubevela,kubevela__1.10.8__kubevela_1_10_8_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,281
+kubevirt,kubevirt__1.8.2__kubevirt_1_8_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,155
+kubewarden,kubewarden__1.35.0__kubewarden_1_35_0_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,977
+kudo,kudo__0.19.0__kudo_0_19_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,122
+kuma,kuma__2.13.5__kuma_2_13_5_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,328
+kured,kured__1.21.0__kured_1_21_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,78
+kusionstack,kusionstack__0.15.0__kusionstack_0_15_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,326
+kyverno,kyverno__1.18.0__kyverno_1_18_0_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,580
+lima,lima__2.1.1__lima_2_1_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,101
+linkerd,linkerd__edge-26.5.1__linkerd_edge-26_5_1_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,556
+litmus,litmus__3.28.0__litmus_3_28_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+logging-operator-kube-logging,logging-operator-kube-logging__6.4.0__logging-operator-kube-logging_6_4_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,138
+longhorn,longhorn__1.11.2__longhorn_1_11_2_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/longhorn/longhorn.git,1
+loxilb,loxilb__0.9.8.5__loxilb_0_9_8_5_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,92
+meshery,meshery__0.8.206__meshery_0_8_206_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,405
+metal3-io,metal3-io__0.13.0__metal3-io_0_13_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/metal3-io/baremetal-operator.git,230
+metal,metal__0.12.2__metal_0_12_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,91
+metallb,metallb__0.15.3__metallb_0_15_3_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,85
+microcks,microcks__1.14.0__microcks_1_14_0_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,379
+modelpack,modelpack__0.0.7__modelpack_0_0_7_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/modelpack/model-spec.git,4
+nats,nats__2.14.0__nats_2_14_0_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,11
+network-service-mesh,network-service-mesh__1.18.0__network-service-mesh_1_18_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,8
+nmstate,nmstate__2.2.60__nmstate_2_2_60_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+notary-project,notary-project__1.3.2__notary-project_1_3_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,24
+oauth2-proxy,oauth2-proxy__7.15.1__oauth2-proxy_7_15_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,68
+open-cluster-management,open-cluster-management__1.3.0__open-cluster-management_1_3_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/open-cluster-management-io/ocm.git,239
+open-policy-agent-opa,open-policy-agent-opa__1.16.1__open-policy-agent-opa_1_16_1_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,1697
+open-policy-containers,open-policy-containers__0.3.5__open-policy-containers_0_3_5_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,103
+openchoreo,openchoreo__1.0.1-hotfix.1__openchoreo_1_0_1-hotfix_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,141
+opencost,opencost__1.120.1__opencost_1_120_1_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,269
+openebs,openebs__4.4.0__openebs_4_4_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+openeverest,openeverest__1.15.2__openeverest_1_15_2_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/openeverest/openeverest.git,1751
+openfeature,openfeature__0.8.0__openfeature_0_8_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+openfga,openfga__1.15.1__openfga_1_15_1_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/openfga/openfga.git,184
+openfunction,openfunction__1.2.0__openfunction_1_2_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,72
+opengemini,opengemini__1.5.2__opengemini_1_5_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+openkruise,openkruise__1.8.3__openkruise_1_8_3_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,123
+opentofu,opentofu__1.11.5__opentofu_1_11_5_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,254
+openyurt,openyurt__1.7.0__openyurt_1_7_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/openyurtio/openyurt.git,218
+operator-framework,operator-framework__1.42.2__operator-framework_1_42_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,236
+operator-sdk,operator-sdk__1.42.0__operator-sdk_1_42_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,238
+oras,oras__1.3.1__oras_1_3_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,24
+oscal-compass,oscal-compass__4.0.2__oscal-compass_4_0_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+ovn-kubernetes,ovn-kubernetes__1.3.0__ovn-kubernetes_1_3_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/ovn-kubernetes/ovn-kubernetes.git,301
+oxia,oxia__0.16.3__oxia_0_16_3_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+paralus,paralus__0.3.0__paralus_0_3_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,135
+parsec,parsec__1.5.0__parsec_1_5_0_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,368
+perses,perses__0.53.1__perses_0_53_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,225
+pipecd,pipecd__0.55.0__pipecd_0_55_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,172
+piraeus-datastore,piraeus-datastore__2.10.6__piraeus-datastore_2_10_6_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/piraeusdatastore/piraeus-operator.git,140
+pixie,pixie__release__pixie_release_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,262
+podman-container-tools,podman-container-tools__5.8.2__podman-container-tools_5_8_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,162
+podman-desktop,podman-desktop__1.26.2__podman-desktop_1_26_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+podman,podman__5.7.1__podman_5_7_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,162
+porter,porter__1.4.0__porter_1_4_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,233
+prometheus,prometheus__3.11.3__prometheus_3_11_3_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,663
+radius,radius__0.56.1__radius_0_56_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,326
+ratify,ratify__1.4.0__ratify_1_4_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,235
+rook,rook__1.19.5__rook_1_19_5_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,206
+runme-notebooks,runme-notebooks__3.16.11__runme-notebooks_3_16_11_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,291
+schemahero,schemahero__0.24.0__schemahero_0_24_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,112
+score,score__0.4.0__score_0_4_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+sermant,sermant__2.3.0__sermant_2_3_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+serverless-devs,serverless-devs__3.1.10__serverless-devs_3_1_10_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+serverless-workflow,serverless-workflow__1.0.0__serverless-workflow_1_0_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+shipwright,shipwright__0.19.3__shipwright_0_19_3_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/shipwright-io/build.git,176
+slimfaas,slimfaas__0.72.0__slimfaas_0_72_0_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,1025
+slimtoolkit,slimtoolkit__1.40.11__slimtoolkit_1_40_11_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,124
+sops,sops__3.13.0__sops_3_13_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/getsops/sops.git,215
+spiderpool,spiderpool__1.1.2__spiderpool_1_1_2_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,195
+spin,spin__4.0.0__spin_4_0_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+spinkube,spinkube__0.6.1__spinkube_0_6_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,89
+spire,spire__1.14.6__spire_1_14_6_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,425
+stacker,stacker__1.2.0__stacker_1_2_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,139
+strimzi,strimzi__1.0.0__strimzi_1_0_0_spdx.json,Tool: mikebom-0.1.0-alpha.9;Organization: mikebom contributors,265
+submariner,submariner__0.23.1__submariner_0_23_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,90
+telepresence,telepresence__2.27.3__telepresence_2_27_3_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,183
+thanos,thanos__0.41.0__thanos_0_41_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,261
+the-update-framework-tuf,the-update-framework-tuf__6.0.0__the-update-framework-tuf_6_0_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+tikv,tikv__8.5.6__tikv_8_5_6_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+tinkerbell,tinkerbell__0.23.0__tinkerbell_0_23_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,168
+tokenetes,tokenetes__1.0.1__tokenetes_1_0_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+tremor,tremor__0.12.4__tremor_0_12_4_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+trickster,trickster__2.0.1__trickster_2_0_1_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,57
+urunc,urunc__0.7.0__urunc_0_7_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,61
+vineyard,vineyard__0.24.4__vineyard_0_24_4_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+virtual-kubelet,virtual-kubelet__1.12.0__virtual-kubelet_1_12_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,109
+visual-studio-code-kubernetes-tools,visual-studio-code-kubernetes-tools__1.3.29__visual-studio-code-kubernetes-tools_1_3_29_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,10
+vitess,vitess__24.0.1__vitess_24_0_1_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/vitessio/vitess.git,1381
+volcano-kthena,volcano-kthena__0.4.0__volcano-kthena_0_4_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,115
+volcano,volcano__1.14.2__volcano_1_14_2_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/volcano-sh/volcano.git,195
+wasmcloud,wasmcloud__2.1.0__wasmcloud_2_1_0_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/wasmCloud/wasmCloud.git,1505
+wasmedge-runtime,wasmedge-runtime__0.16.3__wasmedge-runtime_0_16_3_spdx.json,Tool: mikebom-0.1.0-alpha.16;Organization: mikebom contributors;Tool: mikebom-0.1.0-alpha.16 source: repo:https://github.com/WasmEdge/WasmEdge.git,5
+werf,werf__2.67.2__werf_2_67_2_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,365
+youki,youki__0.6.0__youki_0_6_0_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,1
+zot,zot__2.1.15__zot_2_1_15_spdx.json,Tool: bom-v0.7.1;Tool: cncf-automation-sbom-generator;Tool: go-licenses,523
