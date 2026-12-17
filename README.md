@@ -1,14 +1,36 @@
 # Latest-version coverage on the CNCF SBOM corpus
 
-A measurement for two open design questions in [BOMHort](https://github.com/seebom-labs/BOMHort) issue #509 (outdated components and version distance): how far a deps.dev based "latest version" check gets on real SBOMs, where a simple comparison gives the wrong answer for Go, and what a refresh costs in requests.
+A study for BOMHort's dependency intelligence work on [version distance](https://github.com/seebom-labs/BOMHort/issues/509) and [end-of-life detection](https://github.com/seebom-labs/BOMHort/issues/510). It measures version coverage and lookup cost on the CNCF SBOM corpus that BOMHort's example ingests.
 
-Data collected on 16 December 2026. The corpus is the newest release SBOM of each project in the public `cncf-project-sboms` bucket, the bucket BOMHort's CNCF example ingests.
+[Version and request-cost report](data/analysis.txt) · [Lifecycle report](data/eol-analysis.txt)
 
-## What was already known, and what this adds
+The study extends the [container-image coverage check](https://github.com/seebom-labs/BOMHort/issues/509#issuecomment-7465029412) and the [source-SBOM survey](https://github.com/seebom-labs/BOMHort/issues/509#issuecomment-7482589065) by measuring alternate Go major paths and the request savings from the proposed batch-first lookup.
 
-In #509, antcybersec measured source coverage on 15 container images (2,413 purls). Ujjwaljain16 measured 20 source SBOMs, found Go only 3% a major behind, called that a blind spot because a Go v2 is a different module path, and counted 13% of Go versions as pseudo-versions. Dasmat13 proposed calling `GetPackage` only when versionbatch says a version is not the default, or when the version is empty.
+## How the study produces its reports
 
-This study uses the whole bucket and measures those three points: how big the Go blind spot is, what the pseudo-versions are, and how many requests the `isDefault` shortcut saves.
+```mermaid
+flowchart TD
+    sboms["Newest CNCF SBOM per project"] --> parse["Parse package URLs and installed versions"]
+    parse --> rows["packages.csv"]
+    rows --> version["deps.dev batch lookups<br/>Go proxy and alternate major paths"]
+    version --> saved["Saved lookup results"]
+    rows --> analyze["Version coverage and request-cost analysis"]
+    saved --> analyze
+    rows --> lifecycle["Match package URLs to EOL products and cycles"]
+    eol["Saved endoflife.date snapshot"] --> lifecycle
+    images["Syft SBOMs from 16 container images"] --> lifecycle
+    analyze --> report["analysis.txt"]
+    lifecycle --> eolreport["eol-analysis.txt"]
+```
+
+The version report calculates lookup costs from the saved responses. The lifecycle report evaluates the captured product data. Both can be rebuilt offline with `make analyze`.
+
+### Two cases that change the design
+
+| Case | Evidence | What the interface should show |
+|---|---|---|
+| Go major on another module path | One external-secrets SBOM entry uses `evanphx/json-patch@v0.5.2`. The original path still resolves to `v0.5.2`, while `/v5` has a newer major. | Show the same-path result and a separate newer-major-path finding. It may require a migration. |
+| A disputed lifecycle classification | The saved snapshot flags 118 of 184 projects with package URLs. Excluding only Gorilla's disputed entry leaves 11 flagged projects. | Keep the source and date visible so operators can inspect the classification behind the fleet total. |
 
 ## Corpus
 
@@ -25,7 +47,7 @@ Selection takes keys of the form `project/version/file` and the highest version 
 
 ## 1. Go: newer majors under a different module path
 
-A Go v2 or later is a different module (`.../v2`, or `gopkg.in/x.v3`), so the latest version of the module named in the SBOM never shows it. For every Go module I checked whether a clean release `vN.x.y` (no pre-release, no pseudo-version) exists under the next five major paths, using deps.dev `GetPackage`, and read the latest version on the module's own path from `proxy.golang.org/<module>/@latest`.
+A Go v2 or later can use a different module path (`.../v2`, or `gopkg.in/x.v3`), so a same-path lookup can miss the newer major. For every Go module I checked whether a clean release `vN.x.y` (no pre-release, no pseudo-version) exists under the next five major paths, using deps.dev `GetPackage`, and read the latest version on the module's own path from `proxy.golang.org/<module>/@latest`.
 
 | | |
 |---:|---|
@@ -36,11 +58,7 @@ A Go v2 or later is a different module (`.../v2`, or `gopkg.in/x.v3`), so the la
 
 4,344 Go entries are pseudo-versions or unparsable and count as unknown, not as current.
 
-Most common, by number of SBOMs: `go.yaml.in/yaml/v3` and `/v2` (v4.0.0 exists, 106 and 103), `gopkg.in/evanphx/json-patch.v4` (100), `gopkg.in/yaml.v2` (98), `sigs.k8s.io/structured-merge-diff/v6` (83), `gomodules.xyz/jsonpatch/v2` (82), `github.com/evanphx/json-patch` (latest on its own path is v0.5.2, while `/v5` exists, 70), `github.com/cenkalti/backoff/v4` (v7 exists, 66).
-
-Majors get skipped, as json-patch shows, so probing only `N+1` is not enough. 37 modules reach the probe limit of five majors ahead, mostly Azure SDK modules and wasmtime-go.
-
-For #509: on the same path alone, a check finds about two in seven of the Go entries that are really a major behind. Probing `/v(N+1)` to `/v(N+k)` on deps.dev, cached per module path and recorded as its own source, closes most of the gap.
+For example, `github.com/evanphx/json-patch` has v0.5.2 on its original path while `/v5` exists. Thirty-seven modules reached the five-major probe limit. An alternate path signals version availability. Maintainers still need to check compatibility and project lineage.
 
 ## 2. Go pseudo-versions
 
@@ -65,9 +83,9 @@ Over the 18,033 distinct versions in deps.dev ecosystems:
 | Maven | 641 | 76.6% | 9.2% | 325 of 367 |
 | PyPI | 463 | 96.1% | 20.9% | 277 of 364 |
 
-- About one version in five is already the default, so the shortcut cuts `GetPackage` calls from 8,929 to 6,403, about 28%. Entries without a version (1,031) need `GetPackage` either way.
-- deps.dev returns versionbatch results 100 per page (1,000 requested came back as 10 pages of 100). BOMHort's `fetchLicenseBatch` re-sends the whole request, up to 5,000 keys or about 478 KB, with every page token. The 18,033 versions take 181 POSTs.
-- At BOMHort's deps.dev limit of 2 requests a second, that is about 1.5 minutes of batch pages and about 53 minutes of `GetPackage`, before the Go path probes. Caching `GetPackage` per package with a TTL is where most of the saving is.
+Among packages resolved by the batch lookup, the estimate includes a separate `GetPackage` call if any resolved installed version is non-default. That gives **6,403 versus 8,929 calls**, about 28% fewer. Entries without a usable version fall outside the estimate and may need a separate lookup.
+
+The batch itself takes 181 POSTs because deps.dev returns 100 results per page. At two requests per second, the batch pages take about 1.5 minutes and the package lookups about 53 minutes, before Go path probes.
 
 ## 4. End of life (#510)
 
@@ -80,22 +98,16 @@ On 17 December I matched the same corpus to endoflife.date (490 products) throug
 | 118 of 184 | projects with package URLs that have at least one end-of-life entry |
 | 11 of 184 | the same without the Gorilla Go libraries |
 
-One source entry decides the fleet number. endoflife.date marked the Gorilla toolkit as discontinued in November 2025 because of low activity since its revival ([#8896](https://github.com/endoflife-date/endoflife.date/pull/8896)). The eight Gorilla repositories I checked are not archived, and [#10239](https://github.com/endoflife-date/endoflife.date/issues/10239) asks to reverse it. 107 projects would be flagged for Gorilla alone.
+The disputed [Gorilla classification](https://github.com/endoflife-date/endoflife.date/pull/10239) accounts for 107 projects flagged in this snapshot. Matching by product name also creates false positives, for example mapping `github.com/json-iterator/go` to Go. Keep exact package URLs and source provenance so an operator can check the underlying lifecycle record.
 
-The 13 entries with no matching cycle are `github.com/prometheus/prometheus`: the Go module is at v0.308 while the product cycles are 3.x.
-
-Matching by product name instead of package URL would add 715 entries from 134 packages, for example `github.com/json-iterator/go` read as Go (141) and `github.com/lann/ps` read as PowerShell (21).
-
-These source SBOMs hold no distro packages, so I also scanned 16 official container images with Syft 1.57.2, hand-picked to mix supported and end-of-life releases across deb, apk and rpm. A map of nine distro names gave every image's distro a status from the `?distro=` qualifier. All 16 were evaluated, 8 supported and 8 end of life. `python:3.8-slim` is past end of life on a supported Debian 12, so both layers have to be shown. On the 8 images with a supported distro, 4 contain a distro package whose upstream version is past end of life (Perl 5.36 on Debian 12, Python 3.9 on Amazon Linux 2023), although the distro supports it.
-
-For #510: keep the source with each fact, let operators override an entry, match by package URL only, and judge distro packages by the distro's date.
+The 16-image Syft sample tests distro matching. Of the eight images on supported distros, four included a package whose upstream version was past end of life. Debian 12's Perl package illustrates why upstream and distro support should be shown separately.
 
 ## Limits
 
 - One day's data. deps.dev and the proxy change daily.
 - The newest SBOM per project only. 36 SBOMs carry no package URLs.
-- "Newer major exists" means deps.dev lists a clean `vN.x.y` under that path. It does not mean the upgrade is easy or the old major unmaintained. A fork or renamed module could create a path I count.
-- Go paths are case-sensitive on deps.dev. I used them as written in the SBOMs.
+- Go paths are case-sensitive on deps.dev. The probe used paths as written in the SBOMs.
+- The exploratory Go collector caches failed requests after retrying, and its CSV uses `status: ok` even when a lookup was unavailable. The retained local cache for this snapshot had a response for each of the 21,788 distinct request URLs: 4,223 HTTP 200 responses and 17,565 HTTP 404 responses. Future runs can misclassify temporary failures as missing data. A production resolver should keep unavailable lookups distinct from definitive negatives and retry temporary failures.
 - 7 of the 1,060 tagged latest versions in section 2 are pre-releases.
 - Request counts ignore response times and quotas.
 - Section 4 uses one endoflife.date snapshot. The images are a small hand-picked sample that tests the matching, not a picture of a real fleet.
