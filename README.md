@@ -10,17 +10,23 @@ The study extends the [container-image coverage check](https://github.com/seebom
 
 ```mermaid
 flowchart TD
-    sboms["Newest CNCF SBOM per project"] --> parse["Parse package URLs and installed versions"]
-    parse --> rows["packages.csv"]
-    rows --> version["deps.dev batch lookups<br/>Go proxy and alternate major paths"]
-    version --> saved["Saved lookup results"]
-    rows --> analyze["Version coverage and request-cost analysis"]
-    saved --> analyze
-    rows --> lifecycle["Match package URLs to EOL products and cycles"]
-    eol["Saved endoflife.date snapshot"] --> lifecycle
-    images["Syft SBOMs from 16 container images"] --> lifecycle
-    analyze --> report["analysis.txt"]
-    lifecycle --> eolreport["eol-analysis.txt"]
+    subgraph corpus["1. Prepare the inputs"]
+        direction LR
+        sboms["220 project SBOMs<br/>Parse package URLs and versions"] ~~~ images["16 container image SBOMs<br/>Read distro qualifiers"]
+    end
+
+    subgraph lookups["2. Measure two kinds of coverage"]
+        direction LR
+        versions["Versions<br/>deps.dev batch, Go proxy<br/>and alternate major paths"] ~~~ lifecycle["Lifecycle<br/>endoflife.date identifiers,<br/>release cycles and distro map"]
+    end
+
+    subgraph reports["3. Rebuild offline"]
+        direction LR
+        versionreport["analysis.txt<br/>Version coverage and request cost"] ~~~ eolreport["eol-analysis.txt<br/>Lifecycle coverage and unmatched entries"]
+    end
+
+    corpus --> lookups
+    lookups --> reports
 ```
 
 The version report calculates lookup costs from the saved responses. The lifecycle report evaluates the captured product data. Both can be rebuilt offline with `make analyze`.
